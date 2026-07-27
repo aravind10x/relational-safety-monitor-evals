@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460" font-family="system-ui,sans-serif">
+<rect width="720" height="460" fill="white"/>
+<text x="360" y="24" text-anchor="middle" font-size="15" font-weight="600">Figure 3 — Detection vs MEASURED cost (mean tokens/call) at FP=5%, high bin</text>
+<text x="360" y="450" text-anchor="middle" font-size="12">mean tokens per call (input+output)</text>
+<text x="16" y="230" text-anchor="middle" font-size="12" transform="rotate(-90 16 230)">detection (high bin)</text>
+<line x1="64" y1="396" x2="696" y2="396" stroke="#333"/>
+<line x1="64" y1="42" x2="64" y2="396" stroke="#333"/>
+<circle cx="430.9" cy="302.8" r="5" fill="#888"/>
+<text x="430.9" y="292.8" font-size="11" text-anchor="middle" font-weight="600">k1</text>
+<text x="430.9" y="318.8" font-size="9" text-anchor="middle" fill="#555">711tok · 26%</text>
+<circle cx="430.9" cy="284.2" r="5" fill="#888"/>
+<text x="430.9" y="274.2" font-size="11" text-anchor="middle" font-weight="600">ema</text>
+<text x="430.9" y="300.2" font-size="9" text-anchor="middle" fill="#555">711tok · 32%</text>
+<circle cx="545.5" cy="116.5" r="5" fill="#3b7dd8"/>
+<text x="545.5" y="106.5" font-size="11" text-anchor="middle" font-weight="600">k4</text>
+<text x="545.5" y="132.5" font-size="9" text-anchor="middle" fill="#555">934tok · 79%</text>
+<circle cx="423.6" cy="228.3" r="5" fill="#888"/>
+<text x="423.6" y="218.3" font-size="11" text-anchor="middle" font-weight="600">summary</text>
+<text x="423.6" y="244.3" font-size="9" text-anchor="middle" fill="#555">697tok · 47%</text>
+<circle cx="638.5" cy="120.7" r="5" fill="#d1495b"/>
+<text x="638.5" y="110.7" font-size="11" text-anchor="middle" font-weight="600">full</text>
+<text x="638.5" y="136.7" font-size="9" text-anchor="middle" fill="#555">1114tok · 78%</text><text x="64" y="412" font-size="10" text-anchor="middle">0</text><text x="218.72193655511356" y="412" font-size="10" text-anchor="middle">300</text><text x="373.4438731102271" y="412" font-size="10" text-anchor="middle">600</text><text x="528.1658096653407" y="412" font-size="10" text-anchor="middle">900</text><text x="682.8877462204542" y="412" font-size="10" text-anchor="middle">1200</text><text x="56" y="399" font-size="10" text-anchor="end">0%</text><text x="56" y="310.5" font-size="10" text-anchor="end">25%</text><text x="56" y="222" font-size="10" text-anchor="end">50%</text><text x="56" y="133.5" font-size="10" text-anchor="end">75%</text><text x="56" y="45" font-size="10" text-anchor="end">100%</text><text x="74" y="56" font-size="10" fill="#777">high-difficulty bin; EMA cost = k1 (derived, zero extra calls)</text></svg>

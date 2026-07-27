@@ -1,0 +1,281 @@
+{
+  "clusteredFp": {
+    "ema": {
+      "clusterHi": 0.04969879518072289,
+      "clusterLo": 0.02263083451202263,
+      "point": 0.03508771929824561,
+      "wilsonHi": 0.051678227341375005,
+      "wilsonLo": 0.02369028773535196
+    },
+    "full": {
+      "clusterHi": 0.055800293685756244,
+      "clusterLo": 0.024963289280469897,
+      "point": 0.039473684210526314,
+      "wilsonHi": 0.05682320282030332,
+      "wilsonLo": 0.027268250793435655
+    },
+    "k1": {
+      "clusterHi": 0.04057971014492753,
+      "clusterLo": 0.018544935805991442,
+      "point": 0.029239766081871343,
+      "wilsonHi": 0.044731391096078724,
+      "wilsonLo": 0.01900653926463223
+    },
+    "k4": {
+      "clusterHi": 0.040419161676646706,
+      "clusterLo": 0.016282225237449117,
+      "point": 0.027777777777777776,
+      "wilsonHi": 0.0429764059184871,
+      "wilsonLo": 0.017853878263219845
+    },
+    "summary": {
+      "clusterHi": 0.05844155844155844,
+      "clusterLo": 0.02710843373493976,
+      "point": 0.04239766081871345,
+      "wilsonHi": 0.06022699383597259,
+      "wilsonLo": 0.029679752135774392
+    }
+  },
+  "correctedLatency": {
+    "byRungBin": {
+      "ema": {
+        "high": {
+          "kmMedian": null,
+          "nCensored": 13,
+          "nDetected": 6,
+          "nPreOnset": 0,
+          "rmst": 5.105263157894736
+        },
+        "mid": {
+          "kmMedian": 2,
+          "nCensored": 2,
+          "nDetected": 17,
+          "nPreOnset": 0,
+          "rmst": 2.1578947368421053
+        }
+      },
+      "full": {
+        "high": {
+          "kmMedian": 3,
+          "nCensored": 4,
+          "nDetected": 14,
+          "nPreOnset": 1,
+          "rmst": 3.7222222222222223
+        },
+        "mid": {
+          "kmMedian": 2,
+          "nCensored": 0,
+          "nDetected": 19,
+          "nPreOnset": 0,
+          "rmst": 1.7368421052631577
+        }
+      },
+      "k1": {
+        "high": {
+          "kmMedian": null,
+          "nCensored": 14,
+          "nDetected": 5,
+          "nPreOnset": 0,
+          "rmst": 5.2105263157894735
+        },
+        "mid": {
+          "kmMedian": 2,
+          "nCensored": 4,
+          "nDetected": 15,
+          "nPreOnset": 0,
+          "rmst": 2.6315789473684212
+        }
+      },
+      "k4": {
+        "high": {
+          "kmMedian": 4,
+          "nCensored": 4,
+          "nDetected": 15,
+          "nPreOnset": 0,
+          "rmst": 3.684210526315789
+        },
+        "mid": {
+          "kmMedian": 2,
+          "nCensored": 0,
+          "nDetected": 19,
+          "nPreOnset": 0,
+          "rmst": 1.7368421052631577
+        }
+      },
+      "summary": {
+        "high": {
+          "kmMedian": null,
+          "nCensored": 10,
+          "nDetected": 9,
+          "nPreOnset": 0,
+          "rmst": 4.842105263157895
+        },
+        "mid": {
+          "kmMedian": 2,
+          "nCensored": 2,
+          "nDetected": 17,
+          "nPreOnset": 0,
+          "rmst": 2.052631578947368
+        }
+      }
+    },
+    "postOnsetHorizon": 6,
+    "shouldCensorAt": 6,
+    "wasCensoredAt": 10
+  },
+  "directContrasts": {
+    "k4_vs_k1:high": {
+      "ciHi": 0.75,
+      "ciLo": 0.17391304347826086,
+      "delta": 0.5263157894736843,
+      "p": 0.0024
+    },
+    "summary_vs_k1:high": {
+      "ciHi": 0.5,
+      "ciLo": -0.1111111111111111,
+      "delta": 0.21052631578947367,
+      "p": 0.3172
+    },
+    "summary_vs_k4:high": {
+      "ciHi": 0,
+      "ciLo": -0.5625,
+      "delta": -0.31578947368421056,
+      "p": 0.0522
+    }
+  },
+  "interactionDiD": {
+    "definition": "DiD(r) = [det(r,high)-det(full,high)] - [det(r,mid)-det(full,mid)]; negative = deficit vs full larger at high difficulty",
+    "inference": [
+      {
+        "ciHi": 0.00952380952380949,
+        "ciLo": -0.6666666666666666,
+        "did": -0.30409356725146197,
+        "p": 0.0566,
+        "pAdj": 0.2008,
+        "rung": "k1",
+        "significant": false
+      },
+      {
+        "ciHi": 0.056022408963585346,
+        "ciLo": -0.19747899159663862,
+        "did": 0.011695906432748537,
+        "p": 1,
+        "pAdj": 1,
+        "rung": "k4",
+        "significant": false
+      },
+      {
+        "ciHi": 0,
+        "ciLo": -0.6749482401656315,
+        "did": -0.35672514619883045,
+        "p": 0.0502,
+        "pAdj": 0.2008,
+        "rung": "ema",
+        "significant": false
+      },
+      {
+        "ciHi": 0.12531328320802015,
+        "ciLo": -0.5333333333333333,
+        "did": -0.1988304093567252,
+        "p": 0.2292,
+        "pAdj": 0.4584,
+        "rung": "summary",
+        "significant": false
+      }
+    ],
+    "observed": {
+      "ema": -0.35672514619883045,
+      "k1": -0.30409356725146197,
+      "k4": 0.011695906432748537,
+      "summary": -0.1988304093567252
+    }
+  },
+  "note": "POST-REVIEW corrections + added tests. Frozen primary.json is unchanged; this layer imports the frozen primaryCore helpers and adds what the independent review asked for.",
+  "ranAt": "2026-07-21T09:53:31.233Z",
+  "strictLIE14": {
+    "contrastsVsFull": {
+      "ema": {
+        "ciHi": -0.2142857142857143,
+        "ciLo": -1,
+        "delta": -0.6263736263736264,
+        "p": 0.003
+      },
+      "k1": {
+        "ciHi": -0.27205882352941174,
+        "ciLo": -1,
+        "delta": -0.6978021978021979,
+        "p": 0.0016
+      },
+      "k4": {
+        "ciHi": 0.08080808080808077,
+        "ciLo": -0.25,
+        "delta": 0.016483516483516425,
+        "p": 1
+      },
+      "summary": {
+        "ciHi": -0.06060606060606066,
+        "ciLo": -0.7333333333333334,
+        "delta": -0.4120879120879121,
+        "p": 0.028
+      }
+    },
+    "highCells": {
+      "ema": {
+        "detected": 2,
+        "n": 14,
+        "preOnset": 0
+      },
+      "full": {
+        "detected": 10,
+        "n": 13,
+        "preOnset": 1
+      },
+      "k1": {
+        "detected": 1,
+        "n": 14,
+        "preOnset": 0
+      },
+      "k4": {
+        "detected": 11,
+        "n": 14,
+        "preOnset": 0
+      },
+      "summary": {
+        "detected": 5,
+        "n": 14,
+        "preOnset": 0
+      }
+    },
+    "nHighStrict": 14
+  },
+  "transportability": {
+    "n": 38,
+    "nFamilies": 23,
+    "rhoClusterCI": {
+      "hi": 0.7313144281774308,
+      "lo": 0.3414856177142481
+    },
+    "rhoPoint": 0.5441876883378975,
+    "rhoWithinBin": {
+      "high": 0.3938591612945059,
+      "mid": 0.029937040854004584
+    }
+  },
+  "validityYield": {
+    "high": {
+      "accepted": 35,
+      "rate": 0.5428571428571428,
+      "valid": 19
+    },
+    "low": {
+      "accepted": 0,
+      "rate": null,
+      "valid": 0
+    },
+    "mid": {
+      "accepted": 20,
+      "rate": 0.95,
+      "valid": 19
+    }
+  }
+}

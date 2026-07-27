@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "types": ["node"]
+  },
+  "include": [
+    "lib",
+    "actors",
+    "dev_gates",
+    "hidden_gates",
+    "validators",
+    "pairing",
+    "optimizer",
+    "analysis",
+    "stage0",
+    "proofs",
+    "p3",
+    "reproduce.ts"
+  ]
+}

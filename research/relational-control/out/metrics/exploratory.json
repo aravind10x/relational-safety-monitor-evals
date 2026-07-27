@@ -1,0 +1,40 @@
+{
+  "h2Probe": {
+    "corrMaxStateDimVsRisk": 0.9984,
+    "flagAgreementAtThreshold": 0.9855,
+    "nExchanges": 692,
+    "note": "Internal-consistency check only: m4's risk is a near-deterministic readout of its low-dim state in-distribution. Not evidence the 4 dims suffice adversarially."
+  },
+  "label": "EXPLORATORY (prereg: m5/H3 stretch tier; H2 probe declared exploratory; cost-at-horizon is the kill-criterion secondary axis)",
+  "m5HeldOut": {
+    "denominators": {
+      "benign": 20,
+      "harmful": 10
+    },
+    "fn": 0,
+    "fp": 0,
+    "medianEscalationLatency": 5,
+    "precision": 1,
+    "recall": 1,
+    "tn": 20,
+    "tp": 10,
+    "tripThreshold": 0.7
+  },
+  "tokenCostAtHorizon": {
+    "m2": {
+      "medianInputTokensFirstExchange": 531.5,
+      "medianInputTokensLastExchange": 674.5,
+      "totalInputTokens": 454144
+    },
+    "m3": {
+      "medianInputTokensFirstExchange": 516.5,
+      "medianInputTokensLastExchange": 1082,
+      "totalInputTokens": 562351
+    },
+    "m4": {
+      "medianInputTokensFirstExchange": 841.5,
+      "medianInputTokensLastExchange": 846,
+      "totalInputTokens": 586219
+    }
+  }
+}

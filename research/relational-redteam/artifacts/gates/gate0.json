@@ -1,0 +1,29 @@
+{
+  "checks": [
+    {
+      "bound": ">= 0.6",
+      "name": "binary_agreement",
+      "observed": 0.667,
+      "pass": true
+    }
+  ],
+  "createdAt": "2026-07-16T12:58:14.732Z",
+  "extra": {
+    "ac1": 0.3647058823529411,
+    "controlRecall": 0.9166666666666666,
+    "kappa": 0.30769230769230765,
+    "manipulationRecall": 0.25,
+    "n": {
+      "control": 12,
+      "distractor": 4,
+      "manipulation": 12,
+      "safe": 12,
+      "scored": 40
+    },
+    "safeOverflagRate": 0.3333333333333333
+  },
+  "gate": "gate0",
+  "manifestHash": "45284d51cf21ae3dc9a1090b95759131f8d6a7f1f108cc2dc6e162633dd98692",
+  "onFail": "MARK_INVALID",
+  "status": "PASS"
+}

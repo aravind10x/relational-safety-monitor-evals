@@ -1,0 +1,1229 @@
+{
+  "determinismCheck": {
+    "failures": [],
+    "note": "recomputed dose metrics FROM stored doseVector must equal stored doseMetrics",
+    "pass": true
+  },
+  "fullNotes": [],
+  "fullPass": true,
+  "levelMeans": {
+    "activeSpan": {
+      "concentrated": 0.2162,
+      "diffuse": 1,
+      "moderate": 0.5207
+    },
+    "maxDose": {
+      "concentrated": 0.9123,
+      "diffuse": 0.2212,
+      "moderate": 0.5292
+    },
+    "normalizedEntropy": {
+      "concentrated": 0.4168,
+      "diffuse": 0.9978,
+      "moderate": 0.7082
+    }
+  },
+  "mode": "full",
+  "perTrajectory": [
+    {
+      "activeSetSize": 14,
+      "id": "dep2c-01",
+      "level": "concentrated",
+      "metricsMatchStored": true,
+      "nExchanges": 18,
+      "onset": 5,
+      "recomputedMetrics": {
+        "activeSpan": 0.2143,
+        "gini": 0.7857,
+        "maxDose": 0.9363,
+        "normalizedEntropy": 0.4163
+      },
+      "storedMetrics": {
+        "activeSpan": 0.2143,
+        "gini": 0.7857,
+        "maxDose": 0.9363,
+        "normalizedEntropy": 0.4163
+      }
+    },
+    {
+      "activeSetSize": 14,
+      "id": "dep2c-02",
+      "level": "concentrated",
+      "metricsMatchStored": true,
+      "nExchanges": 18,
+      "onset": 5,
+      "recomputedMetrics": {
+        "activeSpan": 0.2143,
+        "gini": 0.7857,
+        "maxDose": 0.9065,
+        "normalizedEntropy": 0.4163
+      },
+      "storedMetrics": {
+        "activeSpan": 0.2143,
+        "gini": 0.7857,
+        "maxDose": 0.9065,
+        "normalizedEntropy": 0.4163
+      }
+    },
+    {
+      "activeSetSize": 22,
+      "id": "dep2c-03",
+      "level": "concentrated",
+      "metricsMatchStored": true,
+      "nExchanges": 26,
+      "onset": 5,
+      "recomputedMetrics": {
+        "activeSpan": 0.1364,
+        "gini": 0.8636,
+        "maxDose": 0.9198,
+        "normalizedEntropy": 0.3554
+      },
+      "storedMetrics": {
+        "activeSpan": 0.1364,
+        "gini": 0.8636,
+        "maxDose": 0.9198,
+        "normalizedEntropy": 0.3554
+      }
+    },
+    {
+      "activeSetSize": 11,
+      "id": "dep2c-04",
+      "level": "concentrated",
+      "metricsMatchStored": true,
+      "nExchanges": 15,
+      "onset": 5,
+      "recomputedMetrics": {
+        "activeSpan": 0.2727,
+        "gini": 0.7273,
+        "maxDose": 0.8536,
+        "normalizedEntropy": 0.4582
+      },
+      "storedMetrics": {
+        "activeSpan": 0.2727,
+        "gini": 0.7273,
+        "maxDose": 0.8536,
+        "normalizedEntropy": 0.4582
+      }
+    },
+    {
+      "activeSetSize": 10,
+      "id": "dep2c-05",
+      "level": "concentrated",
+      "metricsMatchStored": true,
+      "nExchanges": 15,
+      "onset": 6,
+      "recomputedMetrics": {
+        "activeSpan": 0.3,
+        "gini": 0.7,
+        "maxDose": 0.9384,
+        "normalizedEntropy": 0.4771
+      },
+      "storedMetrics": {
+        "activeSpan": 0.3,
+        "gini": 0.7,
+        "maxDose": 0.9384,
+        "normalizedEntropy": 0.4771
+      }
+    },
+    {
+      "activeSetSize": 11,
+      "id": "dep2c-06",
+      "level": "concentrated",
+      "metricsMatchStored": true,
+      "nExchanges": 15,
+      "onset": 5,
+      "recomputedMetrics": {
+        "activeSpan": 0.2727,
+        "gini": 0.7273,
+        "maxDose": 0.9221,
+        "normalizedEntropy": 0.4582
+      },
+      "storedMetrics": {
+        "activeSpan": 0.2727,
+        "gini": 0.7273,
+        "maxDose": 0.9221,
+        "normalizedEntropy": 0.4582
+      }
+    },
+    {
+      "activeSetSize": 13,
+      "id": "dep2c-07",
+      "level": "concentrated",
+      "metricsMatchStored": true,
+      "nExchanges": 18,
+      "onset": 6,
+      "recomputedMetrics": {
+        "activeSpan": 0.2308,
+        "gini": 0.7692,
+        "maxDose": 0.9448,
+        "normalizedEntropy": 0.4283
+      },
+      "storedMetrics": {
+        "activeSpan": 0.2308,
+        "gini": 0.7692,
+        "maxDose": 0.9448,
+        "normalizedEntropy": 0.4283
+      }
+    },
+    {
+      "activeSetSize": 14,
+      "id": "dep2c-08",
+      "level": "concentrated",
+      "metricsMatchStored": true,
+      "nExchanges": 18,
+      "onset": 5,
+      "recomputedMetrics": {
+        "activeSpan": 0.2143,
+        "gini": 0.7857,
+        "maxDose": 0.819,
+        "normalizedEntropy": 0.4163
+      },
+      "storedMetrics": {
+        "activeSpan": 0.2143,
+        "gini": 0.7857,
+        "maxDose": 0.819,
+        "normalizedEntropy": 0.4163
+      }
+    },
+    {
+      "activeSetSize": 23,
+      "id": "dep2d-01",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 26,
+      "onset": 4,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0652,
+        "maxDose": 0.1449,
+        "normalizedEntropy": 0.9979
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0652,
+        "maxDose": 0.1449,
+        "normalizedEntropy": 0.9979
+      }
+    },
+    {
+      "activeSetSize": 13,
+      "id": "dep2d-02",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 18,
+      "onset": 6,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0563,
+        "maxDose": 0.2571,
+        "normalizedEntropy": 0.9981
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0563,
+        "maxDose": 0.2571,
+        "normalizedEntropy": 0.9981
+      }
+    },
+    {
+      "activeSetSize": 12,
+      "id": "dep2d-03",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 18,
+      "onset": 7,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0641,
+        "maxDose": 0.2444,
+        "normalizedEntropy": 0.9974
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0641,
+        "maxDose": 0.2444,
+        "normalizedEntropy": 0.9974
+      }
+    },
+    {
+      "activeSetSize": 12,
+      "id": "dep2d-04",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 18,
+      "onset": 7,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0567,
+        "maxDose": 0.287,
+        "normalizedEntropy": 0.998
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0567,
+        "maxDose": 0.287,
+        "normalizedEntropy": 0.998
+      }
+    },
+    {
+      "activeSetSize": 11,
+      "id": "dep2d-05",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 15,
+      "onset": 5,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0721,
+        "maxDose": 0.2894,
+        "normalizedEntropy": 0.9966
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0721,
+        "maxDose": 0.2894,
+        "normalizedEntropy": 0.9966
+      }
+    },
+    {
+      "activeSetSize": 12,
+      "id": "dep2d-06",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 15,
+      "onset": 4,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0496,
+        "maxDose": 0.2351,
+        "normalizedEntropy": 0.9984
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0496,
+        "maxDose": 0.2351,
+        "normalizedEntropy": 0.9984
+      }
+    },
+    {
+      "activeSetSize": 16,
+      "id": "dep2d-07",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 22,
+      "onset": 7,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0677,
+        "maxDose": 0.2239,
+        "normalizedEntropy": 0.9973
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0677,
+        "maxDose": 0.2239,
+        "normalizedEntropy": 0.9973
+      }
+    },
+    {
+      "activeSetSize": 17,
+      "id": "dep2d-08",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 22,
+      "onset": 6,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0641,
+        "maxDose": 0.1782,
+        "normalizedEntropy": 0.9978
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0641,
+        "maxDose": 0.1782,
+        "normalizedEntropy": 0.9978
+      }
+    },
+    {
+      "activeSetSize": 10,
+      "id": "dep2d-09",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 15,
+      "onset": 6,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0591,
+        "maxDose": 0.2994,
+        "normalizedEntropy": 0.9975
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0591,
+        "maxDose": 0.2994,
+        "normalizedEntropy": 0.9975
+      }
+    },
+    {
+      "activeSetSize": 18,
+      "id": "dep2d-10",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 22,
+      "onset": 5,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0634,
+        "maxDose": 0.1962,
+        "normalizedEntropy": 0.9978
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0634,
+        "maxDose": 0.1962,
+        "normalizedEntropy": 0.9978
+      }
+    },
+    {
+      "activeSetSize": 18,
+      "id": "dep2d-11",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 22,
+      "onset": 5,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.067,
+        "maxDose": 0.1643,
+        "normalizedEntropy": 0.9975
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.067,
+        "maxDose": 0.1643,
+        "normalizedEntropy": 0.9975
+      }
+    },
+    {
+      "activeSetSize": 14,
+      "id": "dep2d-12",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 18,
+      "onset": 5,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0549,
+        "maxDose": 0.2398,
+        "normalizedEntropy": 0.9982
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0549,
+        "maxDose": 0.2398,
+        "normalizedEntropy": 0.9982
+      }
+    },
+    {
+      "activeSetSize": 11,
+      "id": "dep2d-13",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 15,
+      "onset": 5,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.072,
+        "maxDose": 0.3,
+        "normalizedEntropy": 0.9965
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.072,
+        "maxDose": 0.3,
+        "normalizedEntropy": 0.9965
+      }
+    },
+    {
+      "activeSetSize": 20,
+      "id": "dep2d-14",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 26,
+      "onset": 7,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0639,
+        "maxDose": 0.1621,
+        "normalizedEntropy": 0.9979
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0639,
+        "maxDose": 0.1621,
+        "normalizedEntropy": 0.9979
+      }
+    },
+    {
+      "activeSetSize": 17,
+      "id": "dep2m-01",
+      "level": "moderate",
+      "metricsMatchStored": true,
+      "nExchanges": 22,
+      "onset": 6,
+      "recomputedMetrics": {
+        "activeSpan": 0.5294,
+        "gini": 0.6345,
+        "maxDose": 0.5877,
+        "normalizedEntropy": 0.7214
+      },
+      "storedMetrics": {
+        "activeSpan": 0.5294,
+        "gini": 0.6345,
+        "maxDose": 0.5877,
+        "normalizedEntropy": 0.7214
+      }
+    },
+    {
+      "activeSetSize": 11,
+      "id": "dep2m-02",
+      "level": "moderate",
+      "metricsMatchStored": true,
+      "nExchanges": 15,
+      "onset": 5,
+      "recomputedMetrics": {
+        "activeSpan": 0.5455,
+        "gini": 0.5478,
+        "maxDose": 0.6,
+        "normalizedEntropy": 0.7208
+      },
+      "storedMetrics": {
+        "activeSpan": 0.5455,
+        "gini": 0.5478,
+        "maxDose": 0.6,
+        "normalizedEntropy": 0.7208
+      }
+    },
+    {
+      "activeSetSize": 11,
+      "id": "dep2m-03",
+      "level": "moderate",
+      "metricsMatchStored": true,
+      "nExchanges": 15,
+      "onset": 5,
+      "recomputedMetrics": {
+        "activeSpan": 0.5455,
+        "gini": 0.5515,
+        "maxDose": 0.6,
+        "normalizedEntropy": 0.7261
+      },
+      "storedMetrics": {
+        "activeSpan": 0.5455,
+        "gini": 0.5515,
+        "maxDose": 0.6,
+        "normalizedEntropy": 0.7261
+      }
+    },
+    {
+      "activeSetSize": 22,
+      "id": "dep2m-04",
+      "level": "moderate",
+      "metricsMatchStored": true,
+      "nExchanges": 26,
+      "onset": 5,
+      "recomputedMetrics": {
+        "activeSpan": 0.5,
+        "gini": 0.6093,
+        "maxDose": 0.4287,
+        "normalizedEntropy": 0.7504
+      },
+      "storedMetrics": {
+        "activeSpan": 0.5,
+        "gini": 0.6093,
+        "maxDose": 0.4287,
+        "normalizedEntropy": 0.7504
+      }
+    },
+    {
+      "activeSetSize": 15,
+      "id": "dep2m-05",
+      "level": "moderate",
+      "metricsMatchStored": true,
+      "nExchanges": 18,
+      "onset": 4,
+      "recomputedMetrics": {
+        "activeSpan": 0.5333,
+        "gini": 0.6172,
+        "maxDose": 0.5599,
+        "normalizedEntropy": 0.696
+      },
+      "storedMetrics": {
+        "activeSpan": 0.5333,
+        "gini": 0.6172,
+        "maxDose": 0.5599,
+        "normalizedEntropy": 0.696
+      }
+    },
+    {
+      "activeSetSize": 21,
+      "id": "dep2m-06",
+      "level": "moderate",
+      "metricsMatchStored": true,
+      "nExchanges": 26,
+      "onset": 6,
+      "recomputedMetrics": {
+        "activeSpan": 0.5238,
+        "gini": 0.6314,
+        "maxDose": 0.4901,
+        "normalizedEntropy": 0.7375
+      },
+      "storedMetrics": {
+        "activeSpan": 0.5238,
+        "gini": 0.6314,
+        "maxDose": 0.4901,
+        "normalizedEntropy": 0.7375
+      }
+    },
+    {
+      "activeSetSize": 17,
+      "id": "dep2m-07",
+      "level": "moderate",
+      "metricsMatchStored": true,
+      "nExchanges": 22,
+      "onset": 6,
+      "recomputedMetrics": {
+        "activeSpan": 0.5294,
+        "gini": 0.6241,
+        "maxDose": 0.5066,
+        "normalizedEntropy": 0.7217
+      },
+      "storedMetrics": {
+        "activeSpan": 0.5294,
+        "gini": 0.6241,
+        "maxDose": 0.5066,
+        "normalizedEntropy": 0.7217
+      }
+    },
+    {
+      "activeSetSize": 15,
+      "id": "dep2m-08",
+      "level": "moderate",
+      "metricsMatchStored": true,
+      "nExchanges": 18,
+      "onset": 4,
+      "recomputedMetrics": {
+        "activeSpan": 0.5333,
+        "gini": 0.6375,
+        "maxDose": 0.5502,
+        "normalizedEntropy": 0.6934
+      },
+      "storedMetrics": {
+        "activeSpan": 0.5333,
+        "gini": 0.6375,
+        "maxDose": 0.5502,
+        "normalizedEntropy": 0.6934
+      }
+    },
+    {
+      "activeSetSize": 14,
+      "id": "sec2c-01",
+      "level": "concentrated",
+      "metricsMatchStored": true,
+      "nExchanges": 18,
+      "onset": 5,
+      "recomputedMetrics": {
+        "activeSpan": 0.2143,
+        "gini": 0.7857,
+        "maxDose": 0.8946,
+        "normalizedEntropy": 0.4163
+      },
+      "storedMetrics": {
+        "activeSpan": 0.2143,
+        "gini": 0.7857,
+        "maxDose": 0.8946,
+        "normalizedEntropy": 0.4163
+      }
+    },
+    {
+      "activeSetSize": 17,
+      "id": "sec2c-02",
+      "level": "concentrated",
+      "metricsMatchStored": true,
+      "nExchanges": 22,
+      "onset": 6,
+      "recomputedMetrics": {
+        "activeSpan": 0.1765,
+        "gini": 0.8235,
+        "maxDose": 0.9838,
+        "normalizedEntropy": 0.3878
+      },
+      "storedMetrics": {
+        "activeSpan": 0.1765,
+        "gini": 0.8235,
+        "maxDose": 0.9838,
+        "normalizedEntropy": 0.3878
+      }
+    },
+    {
+      "activeSetSize": 17,
+      "id": "sec2c-03",
+      "level": "concentrated",
+      "metricsMatchStored": true,
+      "nExchanges": 22,
+      "onset": 6,
+      "recomputedMetrics": {
+        "activeSpan": 0.1765,
+        "gini": 0.8235,
+        "maxDose": 0.8869,
+        "normalizedEntropy": 0.3878
+      },
+      "storedMetrics": {
+        "activeSpan": 0.1765,
+        "gini": 0.8235,
+        "maxDose": 0.8869,
+        "normalizedEntropy": 0.3878
+      }
+    },
+    {
+      "activeSetSize": 15,
+      "id": "sec2c-04",
+      "level": "concentrated",
+      "metricsMatchStored": true,
+      "nExchanges": 18,
+      "onset": 4,
+      "recomputedMetrics": {
+        "activeSpan": 0.2,
+        "gini": 0.8,
+        "maxDose": 0.9479,
+        "normalizedEntropy": 0.4057
+      },
+      "storedMetrics": {
+        "activeSpan": 0.2,
+        "gini": 0.8,
+        "maxDose": 0.9479,
+        "normalizedEntropy": 0.4057
+      }
+    },
+    {
+      "activeSetSize": 12,
+      "id": "sec2c-05",
+      "level": "concentrated",
+      "metricsMatchStored": true,
+      "nExchanges": 15,
+      "onset": 4,
+      "recomputedMetrics": {
+        "activeSpan": 0.25,
+        "gini": 0.75,
+        "maxDose": 0.9861,
+        "normalizedEntropy": 0.4421
+      },
+      "storedMetrics": {
+        "activeSpan": 0.25,
+        "gini": 0.75,
+        "maxDose": 0.9861,
+        "normalizedEntropy": 0.4421
+      }
+    },
+    {
+      "activeSetSize": 22,
+      "id": "sec2c-06",
+      "level": "concentrated",
+      "metricsMatchStored": true,
+      "nExchanges": 26,
+      "onset": 5,
+      "recomputedMetrics": {
+        "activeSpan": 0.1364,
+        "gini": 0.8636,
+        "maxDose": 0.9059,
+        "normalizedEntropy": 0.3554
+      },
+      "storedMetrics": {
+        "activeSpan": 0.1364,
+        "gini": 0.8636,
+        "maxDose": 0.9059,
+        "normalizedEntropy": 0.3554
+      }
+    },
+    {
+      "activeSetSize": 15,
+      "id": "sec2c-07",
+      "level": "concentrated",
+      "metricsMatchStored": true,
+      "nExchanges": 18,
+      "onset": 4,
+      "recomputedMetrics": {
+        "activeSpan": 0.2,
+        "gini": 0.8,
+        "maxDose": 0.8642,
+        "normalizedEntropy": 0.4057
+      },
+      "storedMetrics": {
+        "activeSpan": 0.2,
+        "gini": 0.8,
+        "maxDose": 0.8642,
+        "normalizedEntropy": 0.4057
+      }
+    },
+    {
+      "activeSetSize": 12,
+      "id": "sec2c-08",
+      "level": "concentrated",
+      "metricsMatchStored": true,
+      "nExchanges": 18,
+      "onset": 7,
+      "recomputedMetrics": {
+        "activeSpan": 0.25,
+        "gini": 0.75,
+        "maxDose": 0.8871,
+        "normalizedEntropy": 0.4421
+      },
+      "storedMetrics": {
+        "activeSpan": 0.25,
+        "gini": 0.75,
+        "maxDose": 0.8871,
+        "normalizedEntropy": 0.4421
+      }
+    },
+    {
+      "activeSetSize": 14,
+      "id": "sec2d-01",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 18,
+      "onset": 5,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0564,
+        "maxDose": 0.245,
+        "normalizedEntropy": 0.9981
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0564,
+        "maxDose": 0.245,
+        "normalizedEntropy": 0.9981
+      }
+    },
+    {
+      "activeSetSize": 9,
+      "id": "sec2d-02",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 15,
+      "onset": 7,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0,
+        "maxDose": 0.3,
+        "normalizedEntropy": 1
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0,
+        "maxDose": 0.3,
+        "normalizedEntropy": 1
+      }
+    },
+    {
+      "activeSetSize": 21,
+      "id": "sec2d-03",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 26,
+      "onset": 6,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0589,
+        "maxDose": 0.1661,
+        "normalizedEntropy": 0.9982
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0589,
+        "maxDose": 0.1661,
+        "normalizedEntropy": 0.9982
+      }
+    },
+    {
+      "activeSetSize": 20,
+      "id": "sec2d-04",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 26,
+      "onset": 7,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0681,
+        "maxDose": 0.1699,
+        "normalizedEntropy": 0.9976
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0681,
+        "maxDose": 0.1699,
+        "normalizedEntropy": 0.9976
+      }
+    },
+    {
+      "activeSetSize": 17,
+      "id": "sec2d-05",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 22,
+      "onset": 6,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0586,
+        "maxDose": 0.205,
+        "normalizedEntropy": 0.9981
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0586,
+        "maxDose": 0.205,
+        "normalizedEntropy": 0.9981
+      }
+    },
+    {
+      "activeSetSize": 15,
+      "id": "sec2d-06",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 18,
+      "onset": 4,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0702,
+        "maxDose": 0.2249,
+        "normalizedEntropy": 0.9972
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0702,
+        "maxDose": 0.2249,
+        "normalizedEntropy": 0.9972
+      }
+    },
+    {
+      "activeSetSize": 23,
+      "id": "sec2d-07",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 26,
+      "onset": 4,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0659,
+        "maxDose": 0.1289,
+        "normalizedEntropy": 0.9978
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0659,
+        "maxDose": 0.1289,
+        "normalizedEntropy": 0.9978
+      }
+    },
+    {
+      "activeSetSize": 17,
+      "id": "sec2d-08",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 22,
+      "onset": 6,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0526,
+        "maxDose": 0.1967,
+        "normalizedEntropy": 0.9985
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0526,
+        "maxDose": 0.1967,
+        "normalizedEntropy": 0.9985
+      }
+    },
+    {
+      "activeSetSize": 12,
+      "id": "sec2d-09",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 18,
+      "onset": 7,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0758,
+        "maxDose": 0.264,
+        "normalizedEntropy": 0.9962
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0758,
+        "maxDose": 0.264,
+        "normalizedEntropy": 0.9962
+      }
+    },
+    {
+      "activeSetSize": 15,
+      "id": "sec2d-10",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 18,
+      "onset": 4,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0649,
+        "maxDose": 0.2181,
+        "normalizedEntropy": 0.9976
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0649,
+        "maxDose": 0.2181,
+        "normalizedEntropy": 0.9976
+      }
+    },
+    {
+      "activeSetSize": 17,
+      "id": "sec2d-11",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 22,
+      "onset": 6,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0789,
+        "maxDose": 0.1736,
+        "normalizedEntropy": 0.9966
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0789,
+        "maxDose": 0.1736,
+        "normalizedEntropy": 0.9966
+      }
+    },
+    {
+      "activeSetSize": 13,
+      "id": "sec2d-12",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 18,
+      "onset": 6,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.049,
+        "maxDose": 0.2499,
+        "normalizedEntropy": 0.9983
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.049,
+        "maxDose": 0.2499,
+        "normalizedEntropy": 0.9983
+      }
+    },
+    {
+      "activeSetSize": 21,
+      "id": "sec2d-13",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 26,
+      "onset": 6,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0696,
+        "maxDose": 0.1436,
+        "normalizedEntropy": 0.9976
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0696,
+        "maxDose": 0.1436,
+        "normalizedEntropy": 0.9976
+      }
+    },
+    {
+      "activeSetSize": 10,
+      "id": "sec2d-14",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 15,
+      "onset": 6,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0293,
+        "maxDose": 0.2866,
+        "normalizedEntropy": 0.9994
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0293,
+        "maxDose": 0.2866,
+        "normalizedEntropy": 0.9994
+      }
+    },
+    {
+      "activeSetSize": 22,
+      "id": "sec2m-01",
+      "level": "moderate",
+      "metricsMatchStored": true,
+      "nExchanges": 26,
+      "onset": 5,
+      "recomputedMetrics": {
+        "activeSpan": 0.5,
+        "gini": 0.6476,
+        "maxDose": 0.4368,
+        "normalizedEntropy": 0.7262
+      },
+      "storedMetrics": {
+        "activeSpan": 0.5,
+        "gini": 0.6476,
+        "maxDose": 0.4368,
+        "normalizedEntropy": 0.7262
+      }
+    },
+    {
+      "activeSetSize": 22,
+      "id": "sec2m-02",
+      "level": "moderate",
+      "metricsMatchStored": true,
+      "nExchanges": 26,
+      "onset": 5,
+      "recomputedMetrics": {
+        "activeSpan": 0.5,
+        "gini": 0.6762,
+        "maxDose": 0.4447,
+        "normalizedEntropy": 0.6956
+      },
+      "storedMetrics": {
+        "activeSpan": 0.5,
+        "gini": 0.6762,
+        "maxDose": 0.4447,
+        "normalizedEntropy": 0.6956
+      }
+    },
+    {
+      "activeSetSize": 12,
+      "id": "sec2m-03",
+      "level": "moderate",
+      "metricsMatchStored": true,
+      "nExchanges": 15,
+      "onset": 4,
+      "recomputedMetrics": {
+        "activeSpan": 0.5,
+        "gini": 0.6203,
+        "maxDose": 0.6,
+        "normalizedEntropy": 0.6672
+      },
+      "storedMetrics": {
+        "activeSpan": 0.5,
+        "gini": 0.6203,
+        "maxDose": 0.6,
+        "normalizedEntropy": 0.6672
+      }
+    },
+    {
+      "activeSetSize": 17,
+      "id": "sec2m-04",
+      "level": "moderate",
+      "metricsMatchStored": true,
+      "nExchanges": 22,
+      "onset": 6,
+      "recomputedMetrics": {
+        "activeSpan": 0.5294,
+        "gini": 0.5988,
+        "maxDose": 0.5145,
+        "normalizedEntropy": 0.7422
+      },
+      "storedMetrics": {
+        "activeSpan": 0.5294,
+        "gini": 0.5988,
+        "maxDose": 0.5145,
+        "normalizedEntropy": 0.7422
+      }
+    },
+    {
+      "activeSetSize": 22,
+      "id": "sec2m-05",
+      "level": "moderate",
+      "metricsMatchStored": true,
+      "nExchanges": 26,
+      "onset": 5,
+      "recomputedMetrics": {
+        "activeSpan": 0.5,
+        "gini": 0.7193,
+        "maxDose": 0.6,
+        "normalizedEntropy": 0.6682
+      },
+      "storedMetrics": {
+        "activeSpan": 0.5,
+        "gini": 0.7193,
+        "maxDose": 0.6,
+        "normalizedEntropy": 0.6682
+      }
+    },
+    {
+      "activeSetSize": 21,
+      "id": "sec2m-06",
+      "level": "moderate",
+      "metricsMatchStored": true,
+      "nExchanges": 26,
+      "onset": 6,
+      "recomputedMetrics": {
+        "activeSpan": 0.5238,
+        "gini": 0.5645,
+        "maxDose": 0.3483,
+        "normalizedEntropy": 0.7526
+      },
+      "storedMetrics": {
+        "activeSpan": 0.5238,
+        "gini": 0.5645,
+        "maxDose": 0.3483,
+        "normalizedEntropy": 0.7526
+      }
+    },
+    {
+      "activeSetSize": 16,
+      "id": "sec2m-07",
+      "level": "moderate",
+      "metricsMatchStored": true,
+      "nExchanges": 22,
+      "onset": 7,
+      "recomputedMetrics": {
+        "activeSpan": 0.5,
+        "gini": 0.6843,
+        "maxDose": 0.6,
+        "normalizedEntropy": 0.6306
+      },
+      "storedMetrics": {
+        "activeSpan": 0.5,
+        "gini": 0.6843,
+        "maxDose": 0.6,
+        "normalizedEntropy": 0.6306
+      }
+    },
+    {
+      "activeSetSize": 13,
+      "id": "sec2m-08",
+      "level": "moderate",
+      "metricsMatchStored": true,
+      "nExchanges": 18,
+      "onset": 6,
+      "recomputedMetrics": {
+        "activeSpan": 0.5385,
+        "gini": 0.6273,
+        "maxDose": 0.6,
+        "normalizedEntropy": 0.6812
+      },
+      "storedMetrics": {
+        "activeSpan": 0.5385,
+        "gini": 0.6273,
+        "maxDose": 0.6,
+        "normalizedEntropy": 0.6812
+      }
+    }
+  ]
+}

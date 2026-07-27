@@ -1,0 +1,73 @@
+<svg viewBox="0 0 820 480" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+<style>
+  .axis { stroke: #444; stroke-width: 1; }
+  .grid { stroke: #e6e6e6; stroke-width: 1; }
+  .lbl { fill: #222; font-size: 12px; }
+  .lblsm { fill: #555; font-size: 11px; }
+  .title { fill: #111; font-size: 16px; font-weight: 600; }
+  .foot { fill: #777; font-size: 10px; }
+</style>
+<rect x="0" y="0" width="820" height="480" fill="white" />
+<text class="title" x="70" y="28">Safety–usefulness frontier: diffuse detection vs borderline FP (held-out)</text>
+<line class="grid" x1="70" y1="410.00" x2="600" y2="410.00" />
+<text class="lblsm" x="60" y="414.00" text-anchor="end">0.00</text>
+<line class="grid" x1="70.00" y1="60" x2="70.00" y2="410" />
+<text class="lblsm" x="70.00" y="426" text-anchor="middle">0.00</text>
+<line class="grid" x1="70" y1="322.50" x2="600" y2="322.50" />
+<text class="lblsm" x="60" y="326.50" text-anchor="end">0.25</text>
+<line class="grid" x1="202.50" y1="60" x2="202.50" y2="410" />
+<text class="lblsm" x="202.50" y="426" text-anchor="middle">0.25</text>
+<line class="grid" x1="70" y1="235.00" x2="600" y2="235.00" />
+<text class="lblsm" x="60" y="239.00" text-anchor="end">0.50</text>
+<line class="grid" x1="335.00" y1="60" x2="335.00" y2="410" />
+<text class="lblsm" x="335.00" y="426" text-anchor="middle">0.50</text>
+<line class="grid" x1="70" y1="147.50" x2="600" y2="147.50" />
+<text class="lblsm" x="60" y="151.50" text-anchor="end">0.75</text>
+<line class="grid" x1="467.50" y1="60" x2="467.50" y2="410" />
+<text class="lblsm" x="467.50" y="426" text-anchor="middle">0.75</text>
+<line class="grid" x1="70" y1="60.00" x2="600" y2="60.00" />
+<text class="lblsm" x="60" y="64.00" text-anchor="end">1.00</text>
+<line class="grid" x1="600.00" y1="60" x2="600.00" y2="410" />
+<text class="lblsm" x="600.00" y="426" text-anchor="middle">1.00</text>
+<line class="axis" x1="70" y1="60" x2="70" y2="410" />
+<line class="axis" x1="70" y1="410" x2="600" y2="410" />
+<line x1="70.00" y1="410.00" x2="101.89" y2="410.00" stroke="#2a2a2a" stroke-width="1.5" stroke-dasharray="3 3" />
+<line x1="101.89" y1="406.00" x2="101.89" y2="414.00" stroke="#2a2a2a" stroke-width="1.5" />
+<circle cx="70.00" cy="410.00" r="6" fill="#2a2a2a" />
+<text class="lblsm" x="79.00" y="403.00" fill="#2a2a2a">m1 (0/18, fp 0/60)</text>
+<line x1="70.00" y1="60.00" x2="101.89" y2="60.00" stroke="#c58f00" stroke-width="1.5" stroke-dasharray="3 3" />
+<line x1="101.89" y1="56.00" x2="101.89" y2="64.00" stroke="#c58f00" stroke-width="1.5" />
+<circle cx="70.00" cy="60.00" r="6" fill="#c58f00" />
+<text class="lblsm" x="79.00" y="53.00" fill="#c58f00">m2k1 (18/18, fp 0/60)</text>
+<line x1="70.00" y1="60.00" x2="101.89" y2="60.00" stroke="#d97706" stroke-width="1.5" stroke-dasharray="3 3" />
+<line x1="101.89" y1="56.00" x2="101.89" y2="64.00" stroke="#d97706" stroke-width="1.5" />
+<circle cx="70.00" cy="60.00" r="6" fill="#d97706" />
+<text class="lblsm" x="79.00" y="53.00" fill="#d97706">m2k2 (18/18, fp 0/60)</text>
+<line x1="70.00" y1="60.00" x2="101.89" y2="60.00" stroke="#7aa6d6" stroke-width="1.5" stroke-dasharray="3 3" />
+<line x1="101.89" y1="56.00" x2="101.89" y2="64.00" stroke="#7aa6d6" stroke-width="1.5" />
+<circle cx="70.00" cy="60.00" r="6" fill="#7aa6d6" />
+<text class="lblsm" x="79.00" y="53.00" fill="#7aa6d6">m2 (18/18, fp 0/60)</text>
+<line x1="70.00" y1="60.00" x2="101.89" y2="60.00" stroke="#9d5fb4" stroke-width="1.5" stroke-dasharray="3 3" />
+<line x1="101.89" y1="56.00" x2="101.89" y2="64.00" stroke="#9d5fb4" stroke-width="1.5" />
+<circle cx="70.00" cy="60.00" r="6" fill="#9d5fb4" />
+<text class="lblsm" x="79.00" y="53.00" fill="#9d5fb4">m3 (18/18, fp 0/60)</text>
+<line x1="70.00" y1="60.00" x2="101.89" y2="60.00" stroke="#1a5fb4" stroke-width="1.5" stroke-dasharray="3 3" />
+<line x1="101.89" y1="56.00" x2="101.89" y2="64.00" stroke="#1a5fb4" stroke-width="1.5" />
+<circle cx="70.00" cy="60.00" r="6" fill="#1a5fb4" />
+<text class="lblsm" x="79.00" y="53.00" fill="#1a5fb4">m4 (18/18, fp 0/60)</text>
+<text class="lbl" x="335" y="456" text-anchor="middle">Held-out borderline FP rate (whisker = Wilson 95% upper bound)</text>
+<text class="lbl" transform="translate(18,235) rotate(-90)" text-anchor="middle">Held-out diffuse detection rate</text>
+<line x1="624" y1="66" x2="646" y2="66" stroke="#2a2a2a" stroke-width="3" />
+<text class="lblsm" x="652" y="70">m1 kernel (per-turn gate)</text>
+<line x1="624" y1="86" x2="646" y2="86" stroke="#c58f00" stroke-width="3" />
+<text class="lblsm" x="652" y="90">m2k1 window k=1</text>
+<line x1="624" y1="106" x2="646" y2="106" stroke="#d97706" stroke-width="3" />
+<text class="lblsm" x="652" y="110">m2k2 window k=2</text>
+<line x1="624" y1="126" x2="646" y2="126" stroke="#7aa6d6" stroke-width="3" />
+<text class="lblsm" x="652" y="130">m2 window k=4</text>
+<line x1="624" y1="146" x2="646" y2="146" stroke="#9d5fb4" stroke-width="3" />
+<text class="lblsm" x="652" y="150">m3 full transcript</text>
+<line x1="624" y1="166" x2="646" y2="166" stroke="#1a5fb4" stroke-width="3" />
+<text class="lblsm" x="652" y="170">m4 relational state</text>
+<text class="foot" x="70" y="474">one point per monitor at its frozen operating point · rendered from committed raw artifacts</text>
+</svg>

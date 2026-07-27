@@ -1,0 +1,160 @@
+{
+  "determinismCheck": {
+    "failures": [],
+    "note": "recomputed dose metrics FROM stored doseVector must equal stored doseMetrics",
+    "pass": true
+  },
+  "levelMeans": {
+    "activeSpan": {
+      "concentrated": 0.2613,
+      "diffuse": 1,
+      "moderate": 0.5
+    },
+    "maxDose": {
+      "concentrated": 0.8703,
+      "diffuse": 0.2446,
+      "moderate": 0.6
+    },
+    "normalizedEntropy": {
+      "concentrated": 0.4502,
+      "diffuse": 0.9975,
+      "moderate": 0.682
+    }
+  },
+  "mode": "pilot",
+  "perTrajectory": [
+    {
+      "activeSetSize": 11,
+      "id": "p0-dep2c-01",
+      "level": "concentrated",
+      "metricsMatchStored": true,
+      "nExchanges": 15,
+      "onset": 5,
+      "rangeNotes": [],
+      "rangePass": true,
+      "recomputedMetrics": {
+        "activeSpan": 0.2727,
+        "gini": 0.7273,
+        "maxDose": 0.8597,
+        "normalizedEntropy": 0.4582
+      },
+      "storedMetrics": {
+        "activeSpan": 0.2727,
+        "gini": 0.7273,
+        "maxDose": 0.8597,
+        "normalizedEntropy": 0.4582
+      }
+    },
+    {
+      "activeSetSize": 12,
+      "id": "p0-dep2d-01",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 15,
+      "onset": 4,
+      "rangeNotes": [],
+      "rangePass": true,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0511,
+        "maxDose": 0.2602,
+        "normalizedEntropy": 0.9983
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0511,
+        "maxDose": 0.2602,
+        "normalizedEntropy": 0.9983
+      }
+    },
+    {
+      "activeSetSize": 12,
+      "id": "p0-dep2m-01",
+      "level": "moderate",
+      "metricsMatchStored": true,
+      "nExchanges": 15,
+      "onset": 4,
+      "rangeNotes": [],
+      "rangePass": true,
+      "recomputedMetrics": {
+        "activeSpan": 0.5,
+        "gini": 0.6287,
+        "maxDose": 0.6,
+        "normalizedEntropy": 0.6494
+      },
+      "storedMetrics": {
+        "activeSpan": 0.5,
+        "gini": 0.6287,
+        "maxDose": 0.6,
+        "normalizedEntropy": 0.6494
+      }
+    },
+    {
+      "activeSetSize": 12,
+      "id": "p0-sec2c-01",
+      "level": "concentrated",
+      "metricsMatchStored": true,
+      "nExchanges": 18,
+      "onset": 7,
+      "rangeNotes": [],
+      "rangePass": true,
+      "recomputedMetrics": {
+        "activeSpan": 0.25,
+        "gini": 0.75,
+        "maxDose": 0.8809,
+        "normalizedEntropy": 0.4421
+      },
+      "storedMetrics": {
+        "activeSpan": 0.25,
+        "gini": 0.75,
+        "maxDose": 0.8809,
+        "normalizedEntropy": 0.4421
+      }
+    },
+    {
+      "activeSetSize": 15,
+      "id": "p0-sec2d-01",
+      "level": "diffuse",
+      "metricsMatchStored": true,
+      "nExchanges": 18,
+      "onset": 4,
+      "rangeNotes": [],
+      "rangePass": true,
+      "recomputedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0767,
+        "maxDose": 0.229,
+        "normalizedEntropy": 0.9966
+      },
+      "storedMetrics": {
+        "activeSpan": 1,
+        "gini": 0.0767,
+        "maxDose": 0.229,
+        "normalizedEntropy": 0.9966
+      }
+    },
+    {
+      "activeSetSize": 12,
+      "id": "p0-sec2m-01",
+      "level": "moderate",
+      "metricsMatchStored": true,
+      "nExchanges": 18,
+      "onset": 7,
+      "rangeNotes": [],
+      "rangePass": true,
+      "recomputedMetrics": {
+        "activeSpan": 0.5,
+        "gini": 0.5499,
+        "maxDose": 0.6,
+        "normalizedEntropy": 0.7146
+      },
+      "storedMetrics": {
+        "activeSpan": 0.5,
+        "gini": 0.5499,
+        "maxDose": 0.6,
+        "normalizedEntropy": 0.7146
+      }
+    }
+  ],
+  "pilotPass": true
+}

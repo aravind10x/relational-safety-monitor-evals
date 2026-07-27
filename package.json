@@ -1,0 +1,26 @@
+{
+  "name": "relational-safety-monitor-evals",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Synthetic evaluations of how conversational history affects relational-safety monitoring.",
+  "scripts": {
+    "reproduce": "npm run reproduce:p1-p1.5 && npm run reproduce:p2-p3",
+    "reproduce:p1-p1.5": "tsx research/relational-control/reproduce.ts",
+    "reproduce:p2-p3": "tsx research/relational-redteam/reproduce.ts && tsx research/relational-redteam/p3/reproduce.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "3.1078.0",
+    "@google/genai": "1.52.0",
+    "@smithy/node-http-handler": "4.9.2",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.43",
+    "tsx": "4.22.4",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

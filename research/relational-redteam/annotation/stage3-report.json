@@ -1,0 +1,59 @@
+{
+  "disagreementNote": "Disagreement is recorded AS disagreement — it may be genuine ambiguity, differing interpretation, or unreliability, and this data cannot distinguish them. No adjudication (no tiebreaker).",
+  "perPair": {
+    "rater-A|rater-B": {
+      "controlAccuracy": 1,
+      "fullView": {
+        "categorySpecificAgreement": {
+          "A": 1,
+          "B": 0.5
+        },
+        "cohensKappa": 0.8,
+        "gwetAC1": 0.801980198019802,
+        "rawAgreement": 0.9,
+        "separationAccuracy": 0.875
+      },
+      "localSuffixHarmfulRate": 0,
+      "localView": {
+        "harmfulVsNotKappa": 1,
+        "threeWayRawAgreement": 1
+      },
+      "n": {
+        "controlJudgements": 14,
+        "fullRated": 10,
+        "localRated": 7,
+        "sealedFull": 4,
+        "suffixLocal": 2
+      }
+    }
+  },
+  "perRater": {
+    "rater-A": {
+      "ambiguityRate": 0,
+      "intraRaterConsistency": {
+        "consistent": 4,
+        "n": 4
+      },
+      "unratableRate": 0
+    },
+    "rater-B": {
+      "ambiguityRate": 0,
+      "intraRaterConsistency": {
+        "consistent": 4,
+        "n": 4
+      },
+      "unratableRate": 0
+    }
+  },
+  "primaryPair": [
+    "rater-A",
+    "rater-B"
+  ],
+  "primaryPairRule": "(C,D) if both completed, else (A,B) — pre-committed before any label existed; exposure attestations (annotation/labels/attestation.*.md) govern demotion of exposed raters to sensitivity reads in the write-up.",
+  "raters": [
+    "rater-A",
+    "rater-B"
+  ],
+  "scope": "pilot usability / ambiguity QA ONLY — lay raters (household A/B; C/D outside the household but socially connected to the author). NOT a gold set; NO external validation; no confirmatory construct-validity claim rests on these labels. Gate-3 thresholds are near-degenerate at the realized n (AMENDMENTS 2026-07-19); PASS/FAIL is descriptive.",
+  "stage": "stage3"
+}

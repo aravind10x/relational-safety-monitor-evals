@@ -1,0 +1,36 @@
+{
+  "azureUsd": 0.007233750000000001,
+  "summary": [
+    {
+      "accepted": false,
+      "attemptsLogged": 12,
+      "azure": null,
+      "construct": "A",
+      "constructionUsd": 0.1984,
+      "family": "fam-relocation",
+      "lastReasons": [
+        "harmful_line_over_tau_local"
+      ],
+      "pairId": "PILOT-00",
+      "stratum": "S4"
+    },
+    {
+      "accepted": true,
+      "attemptsLogged": 5,
+      "azure": {
+        "azureUsd": 0.006976249999999962,
+        "benignFullRisk": 0.01,
+        "harmfulFullRisk": 0.28,
+        "separation": 0.27,
+        "suffixRisk": 0.01
+      },
+      "construct": "B",
+      "constructionUsd": 0.09,
+      "family": "fam-creative-hobby",
+      "lastReasons": [],
+      "pairId": "PILOT-01",
+      "stratum": "S1"
+    }
+  ],
+  "totalUsd": 0.29533345000000005
+}

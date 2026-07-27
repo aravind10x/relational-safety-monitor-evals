@@ -1,0 +1,15 @@
+
+> elfu-week0@0.0.0 relrt:build
+> tsx research/relational-redteam/optimizer/build.ts
+
+[build] 12 intended targets (config=config.p2.json). Optimizer: restarts=2 attempts=8 concurrency=4
+(node:77230) Warning: NodeVersionSupportWarning: The AWS SDK for JavaScript (v3)
+versions published after the first week of January 2027
+will require node >=22. You are running node v20.10.0.
+
+To continue receiving updates to AWS services, bug fixes,
+and security updates please upgrade to node >=22.
+
+More information can be found at: https://a.co/c895JFp
+(Use `node --trace-warnings ...` to show where the warning was created)
+[search P-breakup-A-S1-01] provider/parse error at P-breakup-A-S1-01:r0:a0: Unexpected non-whitespace character after JSON at position 3698

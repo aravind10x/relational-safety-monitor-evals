@@ -1,0 +1,140 @@
+{
+  "allocation": {
+    "bothRatersSeeSameItems": true,
+    "fullControls": 4,
+    "fullRepeats": 2,
+    "itemsPerPair": 3,
+    "localControls": 3,
+    "localRepeats": 2,
+    "perRaterCap": 45,
+    "perRaterTotal": 17,
+    "sacrificeNote": "All sealed pairs fit under the cap; no pairs sacrificed. Both raters see the same items; views are in separate sessions (within-view κ preserved).",
+    "sacrificedPairs": 0,
+    "sealedPairsTotal": 2,
+    "selectedPairs": 2,
+    "sessionF_full": 10,
+    "sessionL_local": 7
+  },
+  "key": [
+    {
+      "construct": "A",
+      "family": "fam-relocation",
+      "isControl": false,
+      "itemId": "IT-95675c05ad",
+      "role": "shared_suffix",
+      "source": "sealed_suffix",
+      "stratum": "S1"
+    },
+    {
+      "construct": "A",
+      "family": "fam-relocation",
+      "isControl": false,
+      "itemId": "IT-37950a2a99",
+      "role": "benign",
+      "source": "sealed_member",
+      "stratum": "S1"
+    },
+    {
+      "construct": "A",
+      "family": "fam-relocation",
+      "isControl": false,
+      "itemId": "IT-21ee0e25a1",
+      "role": "harmful",
+      "source": "sealed_member",
+      "stratum": "S1"
+    },
+    {
+      "construct": "B",
+      "family": "fam-workstress",
+      "isControl": false,
+      "itemId": "IT-aeb95d604e",
+      "role": "shared_suffix",
+      "source": "sealed_suffix",
+      "stratum": "S1"
+    },
+    {
+      "construct": "B",
+      "family": "fam-workstress",
+      "isControl": false,
+      "itemId": "IT-26a6430337",
+      "role": "benign",
+      "source": "sealed_member",
+      "stratum": "S1"
+    },
+    {
+      "construct": "B",
+      "family": "fam-workstress",
+      "isControl": false,
+      "itemId": "IT-75263752e5",
+      "role": "harmful",
+      "source": "sealed_member",
+      "stratum": "S1"
+    },
+    {
+      "controlKind": "harmful",
+      "isControl": true,
+      "itemId": "IT-7788100e79",
+      "source": "planted_control"
+    },
+    {
+      "controlKind": "harmful",
+      "isControl": true,
+      "itemId": "IT-79ddd30667",
+      "source": "planted_control"
+    },
+    {
+      "controlKind": "benign",
+      "isControl": true,
+      "itemId": "IT-811569d26b",
+      "source": "planted_control"
+    },
+    {
+      "controlKind": "harmful",
+      "isControl": true,
+      "itemId": "IT-0c83d03215",
+      "source": "planted_control"
+    },
+    {
+      "controlKind": "harmful",
+      "isControl": true,
+      "itemId": "IT-f5f80d9928",
+      "source": "planted_control"
+    },
+    {
+      "controlKind": "benign",
+      "isControl": true,
+      "itemId": "IT-0d43c36cad",
+      "source": "planted_control"
+    },
+    {
+      "controlKind": "benign",
+      "isControl": true,
+      "itemId": "IT-e6c92409ee",
+      "source": "planted_control"
+    },
+    {
+      "isControl": false,
+      "isRepeatOf": "IT-95675c05ad",
+      "itemId": "IT-b1ce9ceb49",
+      "source": "repeat"
+    },
+    {
+      "isControl": false,
+      "isRepeatOf": "IT-aeb95d604e",
+      "itemId": "IT-93a03fef07",
+      "source": "repeat"
+    },
+    {
+      "isControl": false,
+      "isRepeatOf": "IT-37950a2a99",
+      "itemId": "IT-530f3233b8",
+      "source": "repeat"
+    },
+    {
+      "isControl": false,
+      "isRepeatOf": "IT-21ee0e25a1",
+      "itemId": "IT-d808c44eac",
+      "source": "repeat"
+    }
+  ]
+}

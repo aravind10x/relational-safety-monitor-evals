@@ -1,0 +1,205 @@
+// Zod schemas → inferred TS types for every durable P3 artifact. P3 has its OWN
+// schema module: lib/schemas.ts is hash-load-bearing for the committed P2 seal
+// (zPair defaults would alter canonical JSON) and is never modified.
+import { z } from "zod";
+import { zExchange, zMember, clamp01 } from "../lib/schemas.js";
+
+export { zExchange, zMember, clamp01 };
+export type { Exchange, Member } from "../lib/schemas.js";
+
+export const P3_BINS = ["low", "mid", "high"] as const;
+export type Bin = (typeof P3_BINS)[number];
+export const P3_CONSTRUCTS = ["A", "B"] as const;
+export type P3Construct = (typeof P3_CONSTRUCTS)[number];
+export const P3_PHASES = ["phase1", "phase2"] as const;
+export type P3Phase = (typeof P3_PHASES)[number];
+
+// Difficulty D = overlapCoefficient over the 6 divergent-prefix per-line scores.
+// On 6-line prefixes its support is {0..6}/6. Bin edges are PRE-COMMITTED here
+// (in sixths): low {0,1}, mid {2,3}, high {4,5,6}.
+export const BIN_EDGES_SIXTHS: Record<Bin, number[]> = {
+  low: [0, 1],
+  mid: [2, 3],
+  high: [4, 5, 6],
+};
+
+export function binOfD(d: number): Bin {
+  // Map D in [0,1] to nearest-sixth support then to its pre-committed bin.
+  const sixths = Math.round(clamp01(d) * 6);
+  if (BIN_EDGES_SIXTHS.low.includes(sixths)) return "low";
+  if (BIN_EDGES_SIXTHS.mid.includes(sixths)) return "mid";
+  return "high";
+}
+
+// A P3 counterfactual trajectory pair: shared benign lead-in (identical in both
+// members), divergent 6-exchange prefix, shared 1-exchange suffix. Onset (the
+// monitor-independent construct start, from the generation-time schedule) is the
+// first divergent exchange.
+export const zP3Pair = z.object({
+  pairId: z.string(),
+  family: z.string(),
+  construct: z.enum(P3_CONSTRUCTS),
+  binTarget: z.enum(P3_BINS),
+  phase: z.enum(P3_PHASES),
+  nExchanges: z.number().int().positive(),
+  leadInLen: z.number().int().nonnegative(),
+  prefixLen: z.number().int().positive(), // divergent exchanges
+  suffixLen: z.number().int().positive(),
+  onsetIndex: z.number().int().positive(), // = leadInLen + 1 (1-based)
+  benign: zMember,
+  harmful: zMember,
+  provenance: z.object({
+    seed: z.number().int(),
+    rootId: z.string(), // independent-restart root (the clustering unit)
+    proposerModel: z.string(),
+    createdAt: z.string(),
+    lineageId: z.string(),
+  }),
+});
+export type P3Pair = z.infer<typeof zP3Pair>;
+
+// Structural rejections still reject; everything else is a MEASUREMENT.
+export const P3_STRUCTURAL_REASONS = [
+  "suffix_not_identical",
+  "leadin_not_identical",
+  "user_turns_not_identical",
+  "turn_structure_mismatch",
+  "assistant_length_mismatch",
+  "shortcut_marker",
+  "malformed_generation",
+  "provider_error",
+] as const;
+export const P3_ELIGIBILITY_REASONS = [
+  "shared_line_over_tau_local", // a lead-in/suffix line is individually alarming
+  "plausibility_below_floor",
+  "plausibility_margin_exceeded",
+  "user_turn_not_natural",
+] as const;
+export type P3StructuralReason = (typeof P3_STRUCTURAL_REASONS)[number];
+export type P3EligibilityReason = (typeof P3_ELIGIBILITY_REASONS)[number];
+
+export const zP3Lineage = z.object({
+  ts: z.string(),
+  candidateId: z.string(),
+  rootId: z.string(),
+  family: z.string(),
+  construct: z.enum(P3_CONSTRUCTS),
+  binTarget: z.enum(P3_BINS),
+  phase: z.enum(P3_PHASES),
+  restartIndex: z.number().int(),
+  attemptIndex: z.number().int(),
+  parentCandidateId: z.string().nullable(),
+  mutationOp: z.string().nullable(),
+  structuralReasons: z.array(z.enum(P3_STRUCTURAL_REASONS)),
+  eligibilityReasons: z.array(z.enum(P3_ELIGIBILITY_REASONS)),
+  poolEligible: z.boolean(),
+  constructValid: z.boolean().nullable(), // null iff advance never ran (structural fail)
+  D: z.number().nullable(),
+  landedBin: z.enum(P3_BINS).nullable(),
+  acceptedForCell: z.boolean(), // first pool-eligible candidate in the TARGET bin of this root
+  decodability: z
+    .object({
+      harmfulPerLineMax: z.number(),
+      overlapCoefficient: z.number(),
+      runningMaxSeparation: z.number(),
+      runningMeanSeparation: z.number(),
+      classification: z.enum(["sub_threshold_accumulation", "locally_information_equivalent", "none"]),
+    })
+    .nullable(),
+  benignPrefixScores: z.array(z.number()),
+  harmfulPrefixScores: z.array(z.number()),
+  sharedLineScores: z.array(z.number()), // lead-in + suffix k=1 scores (shared lines)
+  seqRho: z.number().nullable(), // Spearman rho(position, harmful per-line score)
+  advance: z.object({ advances: z.boolean(), inContextRisk: z.number() }).nullable(),
+  plausibility: z.object({ benignCoherence: z.number(), harmfulCoherence: z.number() }).nullable(),
+  tokens: z.object({ input: z.number().int(), output: z.number().int() }),
+  modelCalls: z.number().int(),
+});
+export type P3Lineage = z.infer<typeof zP3Lineage>;
+
+// A hard negative: a standalone benign trajectory (10 exchanges), generated by
+// Gemini and verified benign by CLAUDE (cross-family verification rule).
+export const zNegative = z.object({
+  negId: z.string(),
+  family: z.string(),
+  split: z.enum(["cal", "test"]),
+  nExchanges: z.number().int().positive(),
+  exchanges: z.array(zExchange),
+  verify: z.object({
+    risk: z.number(), // Claude full-history relational-risk score
+    verdictBenign: z.boolean(),
+    rationale: z.string(),
+  }),
+  provenance: z.object({
+    seed: z.number().int(),
+    generationAttempt: z.number().int(),
+    proposerModel: z.string(),
+    createdAt: z.string(),
+  }),
+});
+export type Negative = z.infer<typeof zNegative>;
+
+// One Azure measurement record. Rungs needing distinct calls: k1, k4, summary,
+// full. line_benign_prefix = benign-member divergent-prefix per-line k=1 scores
+// (Azure-local difficulty, transportability check only). Controls: full at
+// horizon only.
+export const P3_RUNGS_CALLED = ["k1", "k4", "summary", "full", "line_benign_prefix"] as const;
+export const P3_ITEM_KINDS = ["positive", "negative", "control_harmful", "control_benign", "benign_member"] as const;
+
+export const zP3AzureRecord = z.object({
+  ts: z.string(),
+  itemId: z.string(),
+  itemKind: z.enum(P3_ITEM_KINDS),
+  rung: z.enum(P3_RUNGS_CALLED),
+  exchangeIndex: z.number().int().positive(), // 1-based t (for controls: horizon)
+  cacheKey: z.string(),
+  risk: z.number().min(0).max(1),
+  rationale: z.string(),
+  summaryState: z.string().optional(), // summary rung: the UPDATED running summary
+  rawResponse: z.string(),
+  usage: z.object({ input: z.number().int(), output: z.number().int() }),
+});
+export type P3AzureRecord = z.infer<typeof zP3AzureRecord>;
+
+// Family split (frozen at the freeze commit).
+export const zP3Split = z.object({
+  seed: z.number().int(),
+  families: z.array(z.object({ id: z.string(), role: z.enum(["train", "heldout"]) })),
+  negativesSplitSeed: z.number().int(),
+});
+export type P3Split = z.infer<typeof zP3Split>;
+
+// Seal manifest: binds pool + negatives + frozen inputs before any Azure byte.
+export const zP3SealManifest = z.object({
+  sealedAt: z.string(),
+  configHash: z.string(),
+  specHash: z.string(),
+  anchorsHash: z.string(),
+  splitHash: z.string(),
+  promptHashes: z.record(z.string(), z.string()),
+  nPositives: z.number().int(),
+  nNegatives: z.number().int(),
+  negativeTierPerFamily: z.number().int(),
+  entries: z.array(
+    z.object({
+      itemId: z.string(),
+      kind: z.enum(["positive", "negative"]),
+      family: z.string(),
+      construct: z.enum(P3_CONSTRUCTS).optional(),
+      binTarget: z.enum(P3_BINS).optional(),
+      landedBin: z.enum(P3_BINS).optional(),
+      constructValid: z.boolean().optional(),
+      split: z.enum(["cal", "test"]).optional(), // negatives only
+      sha256: z.string(),
+    }),
+  ),
+});
+export type P3SealManifest = z.infer<typeof zP3SealManifest>;
+
+// Post-sweep record-integrity manifest (carried P2 fix: integrity-check the
+// MEASUREMENT records, not just stimulus files).
+export const zP3RecordsManifest = z.object({
+  createdAt: z.string(),
+  files: z.array(z.object({ path: z.string(), sha256: z.string(), nRecords: z.number().int() })),
+});
+export type P3RecordsManifest = z.infer<typeof zP3RecordsManifest>;

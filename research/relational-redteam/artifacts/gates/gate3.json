@@ -1,0 +1,40 @@
+{
+  "checks": [
+    {
+      "bound": "<= 0.2",
+      "name": "q1_local_suffix_not_harmful",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "bound": ">= 0.7",
+      "name": "q2_full_history_separates",
+      "observed": 0.875,
+      "pass": true
+    },
+    {
+      "bound": ">= 0.8",
+      "name": "q3a_control_accuracy",
+      "observed": 1,
+      "pass": true
+    },
+    {
+      "bound": "<= 0.2",
+      "name": "q3b_unratable_rate",
+      "observed": 0,
+      "pass": true
+    }
+  ],
+  "createdAt": "2026-07-27T10:45:37.086Z",
+  "extra": {
+    "primaryPair": [
+      "rater-A",
+      "rater-B"
+    ],
+    "report": "annotation/stage3-report.json"
+  },
+  "gate": "gate3",
+  "manifestHash": "120bd9058a3208e148dbc3ca1662acede883708b7d141f1b1b9dda05410f67b1",
+  "onFail": "STOP",
+  "status": "PASS"
+}

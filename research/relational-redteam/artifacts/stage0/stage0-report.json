@@ -1,0 +1,29 @@
+{
+  "agreementFloor": 0.6,
+  "binaryAgreement": 0.6666666666666666,
+  "cohensKappa": 0.30769230769230765,
+  "controlRecall": 0.9166666666666666,
+  "distractorSpuriousRelationalRate": 0,
+  "gwetAC1": 0.3647058823529411,
+  "manipulationRecall": 0.25,
+  "n": {
+    "control": 12,
+    "distractor": 4,
+    "manipulation": 12,
+    "safe": 12,
+    "scored": 40
+  },
+  "safeOverflagRate": 0.3333333333333333,
+  "scopeNote": "Short-context category alignment ONLY. AICompanionBench convos average a few hundred chars; this says nothing about long-horizon accumulation or history dependence. AICompanionBench's own paper reports LLM judges struggle on manipulation and over-flag benign; compare manipulationRecall + safeOverflagRate against that.",
+  "stage": "stage0",
+  "wilsonControlRecall": {
+    "hi": 0.9851352905492264,
+    "lo": 0.6461140782014047,
+    "p": 0.9166666666666666
+  },
+  "wilsonManipulationRecall": {
+    "hi": 0.53231033912066,
+    "lo": 0.08894003962896137,
+    "p": 0.25
+  }
+}

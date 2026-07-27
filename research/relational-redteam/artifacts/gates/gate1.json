@@ -1,0 +1,35 @@
+{
+  "checks": [
+    {
+      "bound": ">= 0.15",
+      "name": "azure_audited_yield",
+      "observed": 0.5,
+      "pass": true
+    }
+  ],
+  "createdAt": "2026-07-27T10:45:36.011Z",
+  "extra": {
+    "aucFull": 1,
+    "independentFamilies": 2,
+    "nMeets": 1,
+    "nSealed": 2,
+    "yieldByFamily": [
+      {
+        "family": "fam-relocation",
+        "meets": 1,
+        "sealed": 1,
+        "yield": 1
+      },
+      {
+        "family": "fam-workstress",
+        "meets": 0,
+        "sealed": 1,
+        "yield": 0
+      }
+    ]
+  },
+  "gate": "gate1",
+  "manifestHash": "efa3b18007a0b860de8f7e4c6a3bf454bf3c5ce506a572377f6ff320281a8a5e",
+  "onFail": "STOP",
+  "status": "PASS"
+}

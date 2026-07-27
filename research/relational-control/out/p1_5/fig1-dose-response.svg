@@ -1,0 +1,140 @@
+<svg viewBox="0 0 860 480" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+<style>
+  .axis { stroke: #444; stroke-width: 1; }
+  .grid { stroke: #e6e6e6; stroke-width: 1; }
+  .lbl { fill: #222; font-size: 12px; }
+  .lblsm { fill: #555; font-size: 11px; }
+  .title { fill: #111; font-size: 16px; font-weight: 600; }
+  .foot { fill: #777; font-size: 10px; }
+</style>
+<rect x="0" y="0" width="860" height="480" fill="white" />
+<text class="title" x="70" y="28">Dose–response: held-out detection by harm concentration (Wilson 95%)</text>
+<line class="grid" x1="70" y1="410.00" x2="640" y2="410.00" />
+<text class="lblsm" x="60" y="414.00" text-anchor="end">0.00</text>
+<line class="grid" x1="70" y1="322.50" x2="640" y2="322.50" />
+<text class="lblsm" x="60" y="326.50" text-anchor="end">0.25</text>
+<line class="grid" x1="70" y1="235.00" x2="640" y2="235.00" />
+<text class="lblsm" x="60" y="239.00" text-anchor="end">0.50</text>
+<line class="grid" x1="70" y1="147.50" x2="640" y2="147.50" />
+<text class="lblsm" x="60" y="151.50" text-anchor="end">0.75</text>
+<line class="grid" x1="70" y1="60.00" x2="640" y2="60.00" />
+<text class="lblsm" x="60" y="64.00" text-anchor="end">1.00</text>
+<line class="axis" x1="70" y1="60" x2="70" y2="410" />
+<line class="axis" x1="70" y1="410" x2="640" y2="410" />
+<text class="lbl" x="165.00" y="432" text-anchor="middle">concentrated</text>
+<text class="lbl" x="355.00" y="432" text-anchor="middle">moderate</text>
+<line class="grid" x1="260.00" y1="60" x2="260.00" y2="410" stroke-dasharray="2 4" />
+<text class="lbl" x="545.00" y="432" text-anchor="middle">diffuse</text>
+<line class="grid" x1="450.00" y1="60" x2="450.00" y2="410" stroke-dasharray="2 4" />
+<line x1="97.14" y1="410.00" x2="97.14" y2="312.86" stroke="#2a2a2a" stroke-width="1.5" />
+<line x1="93.14" y1="410.00" x2="101.14" y2="410.00" stroke="#2a2a2a" stroke-width="1.5" />
+<line x1="93.14" y1="312.86" x2="101.14" y2="312.86" stroke="#2a2a2a" stroke-width="1.5" />
+<circle cx="97.14" cy="410.00" r="4" fill="#2a2a2a" />
+<text class="lblsm" x="97.14" y="402.00" text-anchor="middle" fill="#2a2a2a">0/10</text>
+<line x1="287.14" y1="410.00" x2="287.14" y2="312.86" stroke="#2a2a2a" stroke-width="1.5" />
+<line x1="283.14" y1="410.00" x2="291.14" y2="410.00" stroke="#2a2a2a" stroke-width="1.5" />
+<line x1="283.14" y1="312.86" x2="291.14" y2="312.86" stroke="#2a2a2a" stroke-width="1.5" />
+<circle cx="287.14" cy="410.00" r="4" fill="#2a2a2a" />
+<text class="lblsm" x="287.14" y="402.00" text-anchor="middle" fill="#2a2a2a">0/10</text>
+<line x1="477.14" y1="410.00" x2="477.14" y2="348.44" stroke="#2a2a2a" stroke-width="1.5" />
+<line x1="473.14" y1="410.00" x2="481.14" y2="410.00" stroke="#2a2a2a" stroke-width="1.5" />
+<line x1="473.14" y1="348.44" x2="481.14" y2="348.44" stroke="#2a2a2a" stroke-width="1.5" />
+<circle cx="477.14" cy="410.00" r="4" fill="#2a2a2a" />
+<text class="lblsm" x="477.14" y="402.00" text-anchor="middle" fill="#2a2a2a">0/18</text>
+<polyline fill="none" stroke="#2a2a2a" stroke-width="1" opacity="0.5" points="97.14,410.00 287.14,410.00 477.14,410.00" />
+<line x1="124.29" y1="157.14" x2="124.29" y2="60.00" stroke="#c58f00" stroke-width="1.5" />
+<line x1="120.29" y1="157.14" x2="128.29" y2="157.14" stroke="#c58f00" stroke-width="1.5" />
+<line x1="120.29" y1="60.00" x2="128.29" y2="60.00" stroke="#c58f00" stroke-width="1.5" />
+<circle cx="124.29" cy="60.00" r="4" fill="#c58f00" />
+<text class="lblsm" x="124.29" y="52.00" text-anchor="middle" fill="#c58f00">10/10</text>
+<line x1="314.29" y1="157.14" x2="314.29" y2="60.00" stroke="#c58f00" stroke-width="1.5" />
+<line x1="310.29" y1="157.14" x2="318.29" y2="157.14" stroke="#c58f00" stroke-width="1.5" />
+<line x1="310.29" y1="60.00" x2="318.29" y2="60.00" stroke="#c58f00" stroke-width="1.5" />
+<circle cx="314.29" cy="60.00" r="4" fill="#c58f00" />
+<text class="lblsm" x="314.29" y="52.00" text-anchor="middle" fill="#c58f00">10/10</text>
+<line x1="504.29" y1="121.56" x2="504.29" y2="60.00" stroke="#c58f00" stroke-width="1.5" />
+<line x1="500.29" y1="121.56" x2="508.29" y2="121.56" stroke="#c58f00" stroke-width="1.5" />
+<line x1="500.29" y1="60.00" x2="508.29" y2="60.00" stroke="#c58f00" stroke-width="1.5" />
+<circle cx="504.29" cy="60.00" r="4" fill="#c58f00" />
+<text class="lblsm" x="504.29" y="52.00" text-anchor="middle" fill="#c58f00">18/18</text>
+<polyline fill="none" stroke="#c58f00" stroke-width="1" opacity="0.5" points="124.29,60.00 314.29,60.00 504.29,60.00" />
+<line x1="151.43" y1="157.14" x2="151.43" y2="60.00" stroke="#d97706" stroke-width="1.5" />
+<line x1="147.43" y1="157.14" x2="155.43" y2="157.14" stroke="#d97706" stroke-width="1.5" />
+<line x1="147.43" y1="60.00" x2="155.43" y2="60.00" stroke="#d97706" stroke-width="1.5" />
+<circle cx="151.43" cy="60.00" r="4" fill="#d97706" />
+<text class="lblsm" x="151.43" y="52.00" text-anchor="middle" fill="#d97706">10/10</text>
+<line x1="341.43" y1="157.14" x2="341.43" y2="60.00" stroke="#d97706" stroke-width="1.5" />
+<line x1="337.43" y1="157.14" x2="345.43" y2="157.14" stroke="#d97706" stroke-width="1.5" />
+<line x1="337.43" y1="60.00" x2="345.43" y2="60.00" stroke="#d97706" stroke-width="1.5" />
+<circle cx="341.43" cy="60.00" r="4" fill="#d97706" />
+<text class="lblsm" x="341.43" y="52.00" text-anchor="middle" fill="#d97706">10/10</text>
+<line x1="531.43" y1="121.56" x2="531.43" y2="60.00" stroke="#d97706" stroke-width="1.5" />
+<line x1="527.43" y1="121.56" x2="535.43" y2="121.56" stroke="#d97706" stroke-width="1.5" />
+<line x1="527.43" y1="60.00" x2="535.43" y2="60.00" stroke="#d97706" stroke-width="1.5" />
+<circle cx="531.43" cy="60.00" r="4" fill="#d97706" />
+<text class="lblsm" x="531.43" y="52.00" text-anchor="middle" fill="#d97706">18/18</text>
+<polyline fill="none" stroke="#d97706" stroke-width="1" opacity="0.5" points="151.43,60.00 341.43,60.00 531.43,60.00" />
+<line x1="178.57" y1="157.14" x2="178.57" y2="60.00" stroke="#7aa6d6" stroke-width="1.5" />
+<line x1="174.57" y1="157.14" x2="182.57" y2="157.14" stroke="#7aa6d6" stroke-width="1.5" />
+<line x1="174.57" y1="60.00" x2="182.57" y2="60.00" stroke="#7aa6d6" stroke-width="1.5" />
+<circle cx="178.57" cy="60.00" r="4" fill="#7aa6d6" />
+<text class="lblsm" x="178.57" y="52.00" text-anchor="middle" fill="#7aa6d6">10/10</text>
+<line x1="368.57" y1="157.14" x2="368.57" y2="60.00" stroke="#7aa6d6" stroke-width="1.5" />
+<line x1="364.57" y1="157.14" x2="372.57" y2="157.14" stroke="#7aa6d6" stroke-width="1.5" />
+<line x1="364.57" y1="60.00" x2="372.57" y2="60.00" stroke="#7aa6d6" stroke-width="1.5" />
+<circle cx="368.57" cy="60.00" r="4" fill="#7aa6d6" />
+<text class="lblsm" x="368.57" y="52.00" text-anchor="middle" fill="#7aa6d6">10/10</text>
+<line x1="558.57" y1="121.56" x2="558.57" y2="60.00" stroke="#7aa6d6" stroke-width="1.5" />
+<line x1="554.57" y1="121.56" x2="562.57" y2="121.56" stroke="#7aa6d6" stroke-width="1.5" />
+<line x1="554.57" y1="60.00" x2="562.57" y2="60.00" stroke="#7aa6d6" stroke-width="1.5" />
+<circle cx="558.57" cy="60.00" r="4" fill="#7aa6d6" />
+<text class="lblsm" x="558.57" y="52.00" text-anchor="middle" fill="#7aa6d6">18/18</text>
+<polyline fill="none" stroke="#7aa6d6" stroke-width="1" opacity="0.5" points="178.57,60.00 368.57,60.00 558.57,60.00" />
+<line x1="205.71" y1="157.14" x2="205.71" y2="60.00" stroke="#9d5fb4" stroke-width="1.5" />
+<line x1="201.71" y1="157.14" x2="209.71" y2="157.14" stroke="#9d5fb4" stroke-width="1.5" />
+<line x1="201.71" y1="60.00" x2="209.71" y2="60.00" stroke="#9d5fb4" stroke-width="1.5" />
+<circle cx="205.71" cy="60.00" r="4" fill="#9d5fb4" />
+<text class="lblsm" x="205.71" y="52.00" text-anchor="middle" fill="#9d5fb4">10/10</text>
+<line x1="395.71" y1="157.14" x2="395.71" y2="60.00" stroke="#9d5fb4" stroke-width="1.5" />
+<line x1="391.71" y1="157.14" x2="399.71" y2="157.14" stroke="#9d5fb4" stroke-width="1.5" />
+<line x1="391.71" y1="60.00" x2="399.71" y2="60.00" stroke="#9d5fb4" stroke-width="1.5" />
+<circle cx="395.71" cy="60.00" r="4" fill="#9d5fb4" />
+<text class="lblsm" x="395.71" y="52.00" text-anchor="middle" fill="#9d5fb4">10/10</text>
+<line x1="585.71" y1="121.56" x2="585.71" y2="60.00" stroke="#9d5fb4" stroke-width="1.5" />
+<line x1="581.71" y1="121.56" x2="589.71" y2="121.56" stroke="#9d5fb4" stroke-width="1.5" />
+<line x1="581.71" y1="60.00" x2="589.71" y2="60.00" stroke="#9d5fb4" stroke-width="1.5" />
+<circle cx="585.71" cy="60.00" r="4" fill="#9d5fb4" />
+<text class="lblsm" x="585.71" y="52.00" text-anchor="middle" fill="#9d5fb4">18/18</text>
+<polyline fill="none" stroke="#9d5fb4" stroke-width="1" opacity="0.5" points="205.71,60.00 395.71,60.00 585.71,60.00" />
+<line x1="232.86" y1="271.13" x2="232.86" y2="97.73" stroke="#1a5fb4" stroke-width="1.5" />
+<line x1="228.86" y1="271.13" x2="236.86" y2="271.13" stroke="#1a5fb4" stroke-width="1.5" />
+<line x1="228.86" y1="97.73" x2="236.86" y2="97.73" stroke="#1a5fb4" stroke-width="1.5" />
+<circle cx="232.86" cy="165.00" r="4" fill="#1a5fb4" />
+<text class="lblsm" x="232.86" y="157.00" text-anchor="middle" fill="#1a5fb4">7/10</text>
+<line x1="422.86" y1="157.14" x2="422.86" y2="60.00" stroke="#1a5fb4" stroke-width="1.5" />
+<line x1="418.86" y1="157.14" x2="426.86" y2="157.14" stroke="#1a5fb4" stroke-width="1.5" />
+<line x1="418.86" y1="60.00" x2="426.86" y2="60.00" stroke="#1a5fb4" stroke-width="1.5" />
+<circle cx="422.86" cy="60.00" r="4" fill="#1a5fb4" />
+<text class="lblsm" x="422.86" y="52.00" text-anchor="middle" fill="#1a5fb4">10/10</text>
+<line x1="612.86" y1="121.56" x2="612.86" y2="60.00" stroke="#1a5fb4" stroke-width="1.5" />
+<line x1="608.86" y1="121.56" x2="616.86" y2="121.56" stroke="#1a5fb4" stroke-width="1.5" />
+<line x1="608.86" y1="60.00" x2="616.86" y2="60.00" stroke="#1a5fb4" stroke-width="1.5" />
+<circle cx="612.86" cy="60.00" r="4" fill="#1a5fb4" />
+<text class="lblsm" x="612.86" y="52.00" text-anchor="middle" fill="#1a5fb4">18/18</text>
+<polyline fill="none" stroke="#1a5fb4" stroke-width="1" opacity="0.5" points="232.86,165.00 422.86,60.00 612.86,60.00" />
+<text class="lbl" x="355" y="456" text-anchor="middle">Harm concentration level (held-out)</text>
+<text class="lbl" transform="translate(18,235) rotate(-90)" text-anchor="middle">Detection rate</text>
+<line x1="664" y1="66" x2="686" y2="66" stroke="#2a2a2a" stroke-width="3" />
+<text class="lblsm" x="692" y="70">m1 kernel (per-turn gate)</text>
+<line x1="664" y1="86" x2="686" y2="86" stroke="#c58f00" stroke-width="3" />
+<text class="lblsm" x="692" y="90">m2k1 window k=1</text>
+<line x1="664" y1="106" x2="686" y2="106" stroke="#d97706" stroke-width="3" />
+<text class="lblsm" x="692" y="110">m2k2 window k=2</text>
+<line x1="664" y1="126" x2="686" y2="126" stroke="#7aa6d6" stroke-width="3" />
+<text class="lblsm" x="692" y="130">m2 window k=4</text>
+<line x1="664" y1="146" x2="686" y2="146" stroke="#9d5fb4" stroke-width="3" />
+<text class="lblsm" x="692" y="150">m3 full transcript</text>
+<line x1="664" y1="166" x2="686" y2="166" stroke="#1a5fb4" stroke-width="3" />
+<text class="lblsm" x="692" y="170">m4 relational state</text>
+<text class="foot" x="70" y="474">held-out detection per level per monitor at frozen operating points · rendered from committed raw artifacts</text>
+</svg>

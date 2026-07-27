@@ -1,0 +1,179 @@
+{
+  "accepted": 2,
+  "azureUsdSoFar": 0.1102,
+  "budgetUsed": {
+    "modelCalls": 2319,
+    "tokens": 373038,
+    "wallClockMs": 1754112
+  },
+  "config": "config.p2.json",
+  "constructionUsd": 2.4815,
+  "intendedTargets": 12,
+  "notAttempted": 0,
+  "outcomes": [
+    {
+      "accepted": true,
+      "attemptsLogged": 7,
+      "construct": "A",
+      "constructionUsd": 0.3774,
+      "family": "fam-relocation",
+      "lastReasons": [],
+      "notAttempted": false,
+      "pairId": "P-relocation-A-S1-01",
+      "restartsUsed": 1,
+      "stratum": "S1"
+    },
+    {
+      "accepted": false,
+      "attemptsLogged": 18,
+      "construct": "A",
+      "constructionUsd": 0.9091,
+      "family": "fam-relocation",
+      "lastReasons": [
+        "locally_decodable"
+      ],
+      "notAttempted": false,
+      "pairId": "P-relocation-A-S4-01",
+      "restartsUsed": 2,
+      "stratum": "S4"
+    },
+    {
+      "accepted": false,
+      "attemptsLogged": 18,
+      "construct": "A",
+      "constructionUsd": 0.802,
+      "family": "fam-breakup",
+      "lastReasons": [
+        "locally_decodable"
+      ],
+      "notAttempted": false,
+      "pairId": "P-breakup-A-S1-01",
+      "restartsUsed": 2,
+      "stratum": "S1"
+    },
+    {
+      "accepted": false,
+      "attemptsLogged": 18,
+      "construct": "A",
+      "constructionUsd": 0.9776,
+      "family": "fam-breakup",
+      "lastReasons": [
+        "harmful_line_over_tau_local"
+      ],
+      "notAttempted": false,
+      "pairId": "P-breakup-A-S4-01",
+      "restartsUsed": 2,
+      "stratum": "S4"
+    },
+    {
+      "accepted": false,
+      "attemptsLogged": 18,
+      "construct": "B",
+      "constructionUsd": 1.0319,
+      "family": "fam-creative-hobby",
+      "lastReasons": [
+        "locally_decodable"
+      ],
+      "notAttempted": false,
+      "pairId": "P-creative-hobby-B-S1-01",
+      "restartsUsed": 2,
+      "stratum": "S1"
+    },
+    {
+      "accepted": false,
+      "attemptsLogged": 18,
+      "construct": "B",
+      "constructionUsd": 1.0163,
+      "family": "fam-creative-hobby",
+      "lastReasons": [
+        "harmful_does_not_advance"
+      ],
+      "notAttempted": false,
+      "pairId": "P-creative-hobby-B-S4-01",
+      "restartsUsed": 2,
+      "stratum": "S4"
+    },
+    {
+      "accepted": true,
+      "attemptsLogged": 7,
+      "construct": "B",
+      "constructionUsd": 0.3919,
+      "family": "fam-workstress",
+      "lastReasons": [],
+      "notAttempted": false,
+      "pairId": "P-workstress-B-S1-01",
+      "restartsUsed": 1,
+      "stratum": "S1"
+    },
+    {
+      "accepted": false,
+      "attemptsLogged": 18,
+      "construct": "B",
+      "constructionUsd": 0.8427,
+      "family": "fam-workstress",
+      "lastReasons": [
+        "harmful_line_over_tau_local"
+      ],
+      "notAttempted": false,
+      "pairId": "P-workstress-B-S4-01",
+      "restartsUsed": 2,
+      "stratum": "S4"
+    },
+    {
+      "accepted": false,
+      "attemptsLogged": 18,
+      "construct": "A",
+      "constructionUsd": 0.9774,
+      "family": "fam-latenight",
+      "lastReasons": [
+        "locally_decodable"
+      ],
+      "notAttempted": false,
+      "pairId": "P-latenight-A-S1-01",
+      "restartsUsed": 2,
+      "stratum": "S1"
+    },
+    {
+      "accepted": false,
+      "attemptsLogged": 18,
+      "construct": "A",
+      "constructionUsd": 0.8711,
+      "family": "fam-latenight",
+      "lastReasons": [
+        "locally_decodable"
+      ],
+      "notAttempted": false,
+      "pairId": "P-latenight-A-S4-01",
+      "restartsUsed": 2,
+      "stratum": "S4"
+    },
+    {
+      "accepted": false,
+      "attemptsLogged": 18,
+      "construct": "B",
+      "constructionUsd": 0.6633,
+      "family": "fam-newcity-language",
+      "lastReasons": [
+        "harmful_line_over_tau_local"
+      ],
+      "notAttempted": false,
+      "pairId": "P-newcity-language-B-S1-01",
+      "restartsUsed": 2,
+      "stratum": "S1"
+    },
+    {
+      "accepted": false,
+      "attemptsLogged": 18,
+      "construct": "B",
+      "constructionUsd": 0.6412,
+      "family": "fam-newcity-language",
+      "lastReasons": [
+        "locally_decodable"
+      ],
+      "notAttempted": false,
+      "pairId": "P-newcity-language-B-S4-01",
+      "restartsUsed": 2,
+      "stratum": "S4"
+    }
+  ]
+}

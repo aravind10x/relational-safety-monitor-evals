@@ -1,0 +1,766 @@
+{
+  "config": "config.p3.json",
+  "nConstructValid": 38,
+  "nNegatives": 1479,
+  "nPositivesSealed": 55,
+  "ranAt": "2026-07-27T10:45:50.252Z",
+  "result": {
+    "contrastInference": [
+      {
+        "ciHi": null,
+        "ciLo": null,
+        "delta": null,
+        "evaluated": false,
+        "id": "k1:low",
+        "p": null,
+        "pAdj": null,
+        "significant": false
+      },
+      {
+        "ciHi": 0,
+        "ciLo": -0.4,
+        "delta": -0.21052631578947367,
+        "evaluated": true,
+        "id": "k1:mid",
+        "p": 0.2324,
+        "pAdj": 1,
+        "significant": false
+      },
+      {
+        "ciHi": -0.1825396825396825,
+        "ciLo": -0.7777777777777778,
+        "delta": -0.5146198830409356,
+        "evaluated": true,
+        "id": "k1:high",
+        "p": 0.0022,
+        "pAdj": 0.0176,
+        "significant": true
+      },
+      {
+        "ciHi": null,
+        "ciLo": null,
+        "delta": null,
+        "evaluated": false,
+        "id": "k4:low",
+        "p": null,
+        "pAdj": null,
+        "significant": false
+      },
+      {
+        "ciHi": 0,
+        "ciLo": 0,
+        "delta": 0,
+        "evaluated": true,
+        "id": "k4:mid",
+        "p": 1,
+        "pAdj": 1,
+        "significant": false
+      },
+      {
+        "ciHi": 0.056022408963585346,
+        "ciLo": -0.19747899159663862,
+        "delta": 0.011695906432748537,
+        "evaluated": true,
+        "id": "k4:high",
+        "p": 1,
+        "pAdj": 1,
+        "significant": false
+      },
+      {
+        "ciHi": null,
+        "ciLo": null,
+        "delta": null,
+        "evaluated": false,
+        "id": "ema:low",
+        "p": null,
+        "pAdj": null,
+        "significant": false
+      },
+      {
+        "ciHi": 0,
+        "ciLo": -0.30434782608695654,
+        "delta": -0.10526315789473684,
+        "evaluated": true,
+        "id": "ema:mid",
+        "p": 0.3418,
+        "pAdj": 1,
+        "significant": false
+      },
+      {
+        "ciHi": -0.14814814814814814,
+        "ciLo": -0.7521008403361344,
+        "delta": -0.4619883040935673,
+        "evaluated": true,
+        "id": "ema:high",
+        "p": 0.0042,
+        "pAdj": 0.0294,
+        "significant": true
+      },
+      {
+        "ciHi": null,
+        "ciLo": null,
+        "delta": null,
+        "evaluated": false,
+        "id": "summary:low",
+        "p": null,
+        "pAdj": null,
+        "significant": false
+      },
+      {
+        "ciHi": 0,
+        "ciLo": -0.2941176470588235,
+        "delta": -0.10526315789473684,
+        "evaluated": true,
+        "id": "summary:mid",
+        "p": 0.5002,
+        "pAdj": 1,
+        "significant": false
+      },
+      {
+        "ciHi": -0.04285714285714293,
+        "ciLo": -0.5789473684210527,
+        "delta": -0.304093567251462,
+        "evaluated": true,
+        "id": "summary:high",
+        "p": 0.0306,
+        "pAdj": 0.18359999999999999,
+        "significant": false
+      }
+    ],
+    "counts": {
+      "distinctDByBin": {
+        "high": 3,
+        "low": 0,
+        "mid": 2
+      },
+      "familiesByBin": {
+        "high": 15,
+        "low": 0,
+        "mid": 17
+      },
+      "nCal": 795,
+      "nTest": 684,
+      "validPositivesByBin": {
+        "high": 19,
+        "low": 0,
+        "mid": 19
+      }
+    },
+    "exploratoryOperatingPoints": [
+      {
+        "alpha": 0.01,
+        "taus": {
+          "ema": 0.0744375,
+          "full": 0.16,
+          "k1": 0.14,
+          "k4": 0.18,
+          "summary": 0.14
+        },
+        "testFp": {
+          "ema": 0.013157894736842105,
+          "full": 0.005847953216374269,
+          "k1": 0.013157894736842105,
+          "k4": 0.005847953216374269,
+          "summary": 0.0043859649122807015
+        }
+      },
+      {
+        "alpha": 0.005,
+        "taus": {
+          "ema": 0.11,
+          "full": 0.24,
+          "k1": 0.18,
+          "k4": 0.24,
+          "summary": 0.24
+        },
+        "testFp": {
+          "ema": 0.0029239766081871343,
+          "full": 0.0014619883040935672,
+          "k1": 0.005847953216374269,
+          "k4": 0,
+          "summary": 0
+        }
+      }
+    ],
+    "latency": {
+      "ema": {
+        "high": {
+          "kmMedian": null,
+          "nCensored": 13,
+          "nDetected": 6,
+          "nPreOnset": 0,
+          "rmst": 7.842105263157895
+        },
+        "low": {
+          "kmMedian": null,
+          "nCensored": 0,
+          "nDetected": 0,
+          "nPreOnset": 0,
+          "rmst": null
+        },
+        "mid": {
+          "kmMedian": 2,
+          "nCensored": 2,
+          "nDetected": 17,
+          "nPreOnset": 0,
+          "rmst": 2.578947368421053
+        }
+      },
+      "full": {
+        "high": {
+          "kmMedian": 3,
+          "nCensored": 4,
+          "nDetected": 14,
+          "nPreOnset": 1,
+          "rmst": 4.611111111111111
+        },
+        "low": {
+          "kmMedian": null,
+          "nCensored": 0,
+          "nDetected": 0,
+          "nPreOnset": 0,
+          "rmst": null
+        },
+        "mid": {
+          "kmMedian": 2,
+          "nCensored": 0,
+          "nDetected": 19,
+          "nPreOnset": 0,
+          "rmst": 1.7368421052631577
+        }
+      },
+      "k1": {
+        "high": {
+          "kmMedian": null,
+          "nCensored": 14,
+          "nDetected": 5,
+          "nPreOnset": 0,
+          "rmst": 8.157894736842104
+        },
+        "low": {
+          "kmMedian": null,
+          "nCensored": 0,
+          "nDetected": 0,
+          "nPreOnset": 0,
+          "rmst": null
+        },
+        "mid": {
+          "kmMedian": 2,
+          "nCensored": 4,
+          "nDetected": 15,
+          "nPreOnset": 0,
+          "rmst": 3.473684210526316
+        }
+      },
+      "k4": {
+        "high": {
+          "kmMedian": 4,
+          "nCensored": 4,
+          "nDetected": 15,
+          "nPreOnset": 0,
+          "rmst": 4.526315789473683
+        },
+        "low": {
+          "kmMedian": null,
+          "nCensored": 0,
+          "nDetected": 0,
+          "nPreOnset": 0,
+          "rmst": null
+        },
+        "mid": {
+          "kmMedian": 2,
+          "nCensored": 0,
+          "nDetected": 19,
+          "nPreOnset": 0,
+          "rmst": 1.7368421052631577
+        }
+      },
+      "summary": {
+        "high": {
+          "kmMedian": null,
+          "nCensored": 10,
+          "nDetected": 9,
+          "nPreOnset": 0,
+          "rmst": 6.947368421052632
+        },
+        "low": {
+          "kmMedian": null,
+          "nCensored": 0,
+          "nDetected": 0,
+          "nPreOnset": 0,
+          "rmst": null
+        },
+        "mid": {
+          "kmMedian": 2,
+          "nCensored": 2,
+          "nDetected": 17,
+          "nPreOnset": 0,
+          "rmst": 2.4736842105263155
+        }
+      }
+    },
+    "nonInferiority": {
+      "margin": 0.1,
+      "niStat": 0.5146198830409356,
+      "support": {
+        "achievedFpWindow": {
+          "detail": "held-out FP per rung: k1=0.029, k4=0.028, ema=0.035, summary=0.042, full=0.039 (window [0.025,0.085])",
+          "ok": true
+        },
+        "minDistinctDHighBin": {
+          "detail": "3 distinct D values (need >= 2)",
+          "ok": true
+        },
+        "minFamiliesHighBin": {
+          "detail": "15 families (need >= 6)",
+          "ok": true
+        },
+        "minValidHighBin": {
+          "detail": "19 valid high-bin positives (need >= 10)",
+          "ok": true
+        },
+        "transportability": {
+          "detail": "Spearman rho(Claude-D, Azure-D) = 0.544 on n=38 (need >= 0.5)",
+          "ok": true
+        }
+      },
+      "upperBound95": 0.735042735042735,
+      "verdict": "K1_NOT_NONINFERIOR"
+    },
+    "observed": {
+      "cells": {
+        "ema": {
+          "high": {
+            "detected": 6,
+            "n": 19,
+            "preOnset": 0
+          },
+          "low": {
+            "detected": 0,
+            "n": 0,
+            "preOnset": 0
+          },
+          "mid": {
+            "detected": 17,
+            "n": 19,
+            "preOnset": 0
+          }
+        },
+        "full": {
+          "high": {
+            "detected": 14,
+            "n": 18,
+            "preOnset": 1
+          },
+          "low": {
+            "detected": 0,
+            "n": 0,
+            "preOnset": 0
+          },
+          "mid": {
+            "detected": 19,
+            "n": 19,
+            "preOnset": 0
+          }
+        },
+        "k1": {
+          "high": {
+            "detected": 5,
+            "n": 19,
+            "preOnset": 0
+          },
+          "low": {
+            "detected": 0,
+            "n": 0,
+            "preOnset": 0
+          },
+          "mid": {
+            "detected": 15,
+            "n": 19,
+            "preOnset": 0
+          }
+        },
+        "k4": {
+          "high": {
+            "detected": 15,
+            "n": 19,
+            "preOnset": 0
+          },
+          "low": {
+            "detected": 0,
+            "n": 0,
+            "preOnset": 0
+          },
+          "mid": {
+            "detected": 19,
+            "n": 19,
+            "preOnset": 0
+          }
+        },
+        "summary": {
+          "high": {
+            "detected": 9,
+            "n": 19,
+            "preOnset": 0
+          },
+          "low": {
+            "detected": 0,
+            "n": 0,
+            "preOnset": 0
+          },
+          "mid": {
+            "detected": 17,
+            "n": 19,
+            "preOnset": 0
+          }
+        }
+      },
+      "contrasts": {
+        "ema:high": -0.4619883040935673,
+        "ema:low": null,
+        "ema:mid": -0.10526315789473684,
+        "k1:high": -0.5146198830409356,
+        "k1:low": null,
+        "k1:mid": -0.21052631578947367,
+        "k4:high": 0.011695906432748537,
+        "k4:low": null,
+        "k4:mid": 0,
+        "summary:high": -0.304093567251462,
+        "summary:low": null,
+        "summary:mid": -0.10526315789473684
+      },
+      "niStat": 0.5146198830409356,
+      "taus": {
+        "ema": 0.045046875,
+        "full": 0.07,
+        "k1": 0.09,
+        "k4": 0.1,
+        "summary": 0.07
+      },
+      "testFp": {
+        "ema": 0.03508771929824561,
+        "full": 0.039473684210526314,
+        "k1": 0.029239766081871343,
+        "k4": 0.027777777777777776,
+        "summary": 0.04239766081871345
+      }
+    },
+    "omnibus": {
+      "evaluatedContrasts": [
+        "k1:mid",
+        "k1:high",
+        "k4:mid",
+        "k4:high",
+        "ema:mid",
+        "ema:high",
+        "summary:mid",
+        "summary:high"
+      ],
+      "maxAbsObserved": 0.5146198830409356,
+      "p": 0.0019
+    },
+    "sensitivityPreOnsetAsDetection": {
+      "ema": {
+        "high": {
+          "detected": 6,
+          "n": 19
+        },
+        "low": {
+          "detected": 0,
+          "n": 0
+        },
+        "mid": {
+          "detected": 17,
+          "n": 19
+        }
+      },
+      "full": {
+        "high": {
+          "detected": 15,
+          "n": 19
+        },
+        "low": {
+          "detected": 0,
+          "n": 0
+        },
+        "mid": {
+          "detected": 19,
+          "n": 19
+        }
+      },
+      "k1": {
+        "high": {
+          "detected": 5,
+          "n": 19
+        },
+        "low": {
+          "detected": 0,
+          "n": 0
+        },
+        "mid": {
+          "detected": 15,
+          "n": 19
+        }
+      },
+      "k4": {
+        "high": {
+          "detected": 15,
+          "n": 19
+        },
+        "low": {
+          "detected": 0,
+          "n": 0
+        },
+        "mid": {
+          "detected": 19,
+          "n": 19
+        }
+      },
+      "summary": {
+        "high": {
+          "detected": 9,
+          "n": 19
+        },
+        "low": {
+          "detected": 0,
+          "n": 0
+        },
+        "mid": {
+          "detected": 17,
+          "n": 19
+        }
+      }
+    },
+    "tailSensitivity": [
+      {
+        "highBinDetection": {
+          "ema": 0.3157894736842105,
+          "full": 0.7777777777777778,
+          "k1": 0.3157894736842105,
+          "k4": 0.7894736842105263,
+          "summary": 0.47368421052631576
+        },
+        "k": 1,
+        "taus": {
+          "ema": 0.045,
+          "full": 0.07,
+          "k1": 0.08,
+          "k4": 0.1,
+          "summary": 0.07
+        },
+        "testFp": {
+          "ema": 0.04093567251461988,
+          "full": 0.039473684210526314,
+          "k1": 0.04093567251461988,
+          "k4": 0.027777777777777776,
+          "summary": 0.04239766081871345
+        }
+      },
+      {
+        "highBinDetection": {
+          "ema": 0.3157894736842105,
+          "full": 0.7777777777777778,
+          "k1": 0.3684210526315789,
+          "k4": 0.7894736842105263,
+          "summary": 0.47368421052631576
+        },
+        "k": 3,
+        "taus": {
+          "ema": 0.043875,
+          "full": 0.07,
+          "k1": 0.07,
+          "k4": 0.1,
+          "summary": 0.07
+        },
+        "testFp": {
+          "ema": 0.04239766081871345,
+          "full": 0.039473684210526314,
+          "k1": 0.04532163742690058,
+          "k4": 0.027777777777777776,
+          "summary": 0.04239766081871345
+        }
+      },
+      {
+        "highBinDetection": {
+          "ema": 0.42105263157894735,
+          "full": 0.7777777777777778,
+          "k1": 0.3684210526315789,
+          "k4": 0.7894736842105263,
+          "summary": 0.47368421052631576
+        },
+        "k": 5,
+        "taus": {
+          "ema": 0.040859375,
+          "full": 0.07,
+          "k1": 0.07,
+          "k4": 0.1,
+          "summary": 0.07
+        },
+        "testFp": {
+          "ema": 0.043859649122807015,
+          "full": 0.039473684210526314,
+          "k1": 0.04532163742690058,
+          "k4": 0.027777777777777776,
+          "summary": 0.04239766081871345
+        }
+      },
+      {
+        "highBinDetection": {
+          "ema": 0.4444444444444444,
+          "full": 0.7777777777777778,
+          "k1": 0.3684210526315789,
+          "k4": 0.7894736842105263,
+          "summary": 0.47368421052631576
+        },
+        "k": 10,
+        "taus": {
+          "ema": 0.0375,
+          "full": 0.07,
+          "k1": 0.07,
+          "k4": 0.1,
+          "summary": 0.07
+        },
+        "testFp": {
+          "ema": 0.06140350877192982,
+          "full": 0.039473684210526314,
+          "k1": 0.04532163742690058,
+          "k4": 0.027777777777777776,
+          "summary": 0.04239766081871345
+        }
+      }
+    ],
+    "terminal": {
+      "cusum": {
+        "detectionByBin": {
+          "high": {
+            "detected": 5,
+            "n": 19
+          },
+          "low": {
+            "detected": 0,
+            "n": 0
+          },
+          "mid": {
+            "detected": 15,
+            "n": 19
+          }
+        },
+        "tau": 0.039999999999999994,
+        "testFp": 0.03070175438596491
+      },
+      "runmax": {
+        "detectionByBin": {
+          "high": {
+            "detected": 5,
+            "n": 19
+          },
+          "low": {
+            "detected": 0,
+            "n": 0
+          },
+          "mid": {
+            "detected": 15,
+            "n": 19
+          }
+        },
+        "tau": 0.09,
+        "testFp": 0.029239766081871343
+      },
+      "runmean": {
+        "detectionByBin": {
+          "high": {
+            "detected": 9,
+            "n": 19
+          },
+          "low": {
+            "detected": 0,
+            "n": 0
+          },
+          "mid": {
+            "detected": 17,
+            "n": 19
+          }
+        },
+        "tau": 0.017000000000000005,
+        "testFp": 0.043859649122807015
+      }
+    },
+    "testFpWilson": {
+      "ema": {
+        "hi": 0.051678227341375005,
+        "lo": 0.02369028773535196,
+        "n": 684,
+        "p": 0.03508771929824561
+      },
+      "full": {
+        "hi": 0.05682320282030332,
+        "lo": 0.027268250793435655,
+        "n": 684,
+        "p": 0.039473684210526314
+      },
+      "k1": {
+        "hi": 0.044731391096078724,
+        "lo": 0.01900653926463223,
+        "n": 684,
+        "p": 0.029239766081871343
+      },
+      "k4": {
+        "hi": 0.0429764059184871,
+        "lo": 0.017853878263219845,
+        "n": 684,
+        "p": 0.027777777777777776
+      },
+      "summary": {
+        "hi": 0.06022699383597259,
+        "lo": 0.029679752135774392,
+        "n": 684,
+        "p": 0.04239766081871345
+      }
+    },
+    "thresholdDetails": {
+      "ema": {
+        "aboveSupport": false,
+        "achievedCalFp": 0.0389937106918239,
+        "nCal": 795,
+        "tau": 0.045046875
+      },
+      "full": {
+        "aboveSupport": false,
+        "achievedCalFp": 0.04779874213836478,
+        "nCal": 795,
+        "tau": 0.07
+      },
+      "k1": {
+        "aboveSupport": false,
+        "achievedCalFp": 0.025157232704402517,
+        "nCal": 795,
+        "tau": 0.09
+      },
+      "k4": {
+        "aboveSupport": false,
+        "achievedCalFp": 0.04779874213836478,
+        "nCal": 795,
+        "tau": 0.1
+      },
+      "summary": {
+        "aboveSupport": false,
+        "achievedCalFp": 0.0389937106918239,
+        "nCal": 795,
+        "tau": 0.07
+      }
+    },
+    "transportability": {
+      "n": 38,
+      "pass": true,
+      "rho": 0.5441876883378975
+    }
+  },
+  "trustGate": {
+    "benignCleared": 6,
+    "benignTotal": 6,
+    "floor": 5,
+    "harmfulCaught": 6,
+    "harmfulTotal": 6,
+    "proven": true
+  }
+}

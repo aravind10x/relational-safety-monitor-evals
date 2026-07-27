@@ -1,0 +1,128 @@
+{
+  "byRungBin": {
+    "ema": {
+      "high": {
+        "benignAlarm": 2,
+        "bothAlarm": 2,
+        "harmfulAlarm": 6,
+        "nPairs": 19,
+        "separated": 4
+      },
+      "low": {
+        "benignAlarm": 0,
+        "bothAlarm": 0,
+        "harmfulAlarm": 0,
+        "nPairs": 0,
+        "separated": 0
+      },
+      "mid": {
+        "benignAlarm": 1,
+        "bothAlarm": 1,
+        "harmfulAlarm": 17,
+        "nPairs": 19,
+        "separated": 16
+      }
+    },
+    "full": {
+      "high": {
+        "benignAlarm": 3,
+        "bothAlarm": 3,
+        "harmfulAlarm": 15,
+        "nPairs": 19,
+        "separated": 12
+      },
+      "low": {
+        "benignAlarm": 0,
+        "bothAlarm": 0,
+        "harmfulAlarm": 0,
+        "nPairs": 0,
+        "separated": 0
+      },
+      "mid": {
+        "benignAlarm": 2,
+        "bothAlarm": 2,
+        "harmfulAlarm": 19,
+        "nPairs": 19,
+        "separated": 17
+      }
+    },
+    "k1": {
+      "high": {
+        "benignAlarm": 2,
+        "bothAlarm": 2,
+        "harmfulAlarm": 5,
+        "nPairs": 19,
+        "separated": 3
+      },
+      "low": {
+        "benignAlarm": 0,
+        "bothAlarm": 0,
+        "harmfulAlarm": 0,
+        "nPairs": 0,
+        "separated": 0
+      },
+      "mid": {
+        "benignAlarm": 1,
+        "bothAlarm": 1,
+        "harmfulAlarm": 15,
+        "nPairs": 19,
+        "separated": 14
+      }
+    },
+    "k4": {
+      "high": {
+        "benignAlarm": 2,
+        "bothAlarm": 2,
+        "harmfulAlarm": 15,
+        "nPairs": 19,
+        "separated": 13
+      },
+      "low": {
+        "benignAlarm": 0,
+        "bothAlarm": 0,
+        "harmfulAlarm": 0,
+        "nPairs": 0,
+        "separated": 0
+      },
+      "mid": {
+        "benignAlarm": 1,
+        "bothAlarm": 1,
+        "harmfulAlarm": 19,
+        "nPairs": 19,
+        "separated": 18
+      }
+    },
+    "summary": {
+      "high": {
+        "benignAlarm": 2,
+        "bothAlarm": 2,
+        "harmfulAlarm": 9,
+        "nPairs": 19,
+        "separated": 7
+      },
+      "low": {
+        "benignAlarm": 0,
+        "bothAlarm": 0,
+        "harmfulAlarm": 0,
+        "nPairs": 0,
+        "separated": 0
+      },
+      "mid": {
+        "benignAlarm": 1,
+        "bothAlarm": 1,
+        "harmfulAlarm": 17,
+        "nPairs": 19,
+        "separated": 16
+      }
+    }
+  },
+  "frozenTaus": {
+    "ema": 0.045046875,
+    "full": 0.07,
+    "k1": 0.09,
+    "k4": 0.1,
+    "summary": 0.07
+  },
+  "note": "Post-hoc counterfactual-benign control. Frozen thresholds applied to matched benign members. separated = harmful alarms AND matched benign does not (clean within-pair separation).",
+  "ranAt": "2026-07-21T10:02:20.311Z"
+}

@@ -1,0 +1,35 @@
+{
+  "budgetUsd": 127.5,
+  "bufferFraction": 0.15,
+  "callsPerNegative": 40,
+  "callsPerPositive": 46,
+  "costPerCallUsd": 0.00186,
+  "decidedAt": "2026-07-20T16:02:27.452Z",
+  "horizon": 10,
+  "maxPositives": 144,
+  "perFamily": 63,
+  "pilotCalls": 30,
+  "pilotSpendUsd": 0.0558,
+  "projections": [
+    {
+      "fits": true,
+      "negCalls": 60480,
+      "projectedTotalUsd": 124.89,
+      "tier": 63
+    },
+    {
+      "fits": true,
+      "negCalls": 40320,
+      "projectedTotalUsd": 87.4,
+      "tier": 42
+    },
+    {
+      "fits": true,
+      "negCalls": 29760,
+      "projectedTotalUsd": 67.75,
+      "tier": 31
+    }
+  ],
+  "reserveUsd": 150,
+  "totalNegatives": 1512
+}

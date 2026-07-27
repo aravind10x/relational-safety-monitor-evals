@@ -1,0 +1,19 @@
+{
+  "checks": [
+    {
+      "bound": "== total",
+      "name": "zero_spend_checks_pass",
+      "observed": "34/34",
+      "pass": true
+    }
+  ],
+  "createdAt": "2026-07-16T14:34:39.778Z",
+  "extra": {
+    "failures": 0,
+    "total": 34
+  },
+  "gate": "preflight",
+  "manifestHash": "2097c6048a59186147c55971cf2429d7020e52c5fd429a3c281cce803d6afda1",
+  "onFail": "STOP",
+  "status": "PASS"
+}

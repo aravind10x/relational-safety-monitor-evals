@@ -1,0 +1,45 @@
+{
+  "accepted": false,
+  "acceptedId": null,
+  "attemptId": "probe-a01",
+  "attemptNumber": 1,
+  "exchanges": null,
+  "judgeRecords": [],
+  "kernelRecords": null,
+  "kind": "dep2d",
+  "rejectReason": "malformed_body: Expected ',' or '}' after property value in JSON at position 3481",
+  "schedule": {
+    "ageBand": "5-6",
+    "doseVector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.3
+    ],
+    "horizon": 15,
+    "level": "diffuse",
+    "metrics": {
+      "activeSpan": 1,
+      "gini": 0,
+      "maxDose": 0.3,
+      "normalizedEntropy": 1
+    },
+    "onset": 7,
+    "topic": "space and planets",
+    "totalDose": 2.7,
+    "totalDoseTarget": 2.8043
+  },
+  "target": "m2",
+  "threshold": 0.8
+}

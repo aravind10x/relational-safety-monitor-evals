@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why P2 had to become P3</title>
+  <link rel="stylesheet" href="../assets/lesson.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow">Lesson 01 · P1.5 → P2 → P3</p>
+  <h1>Why P2 had to become P3</h1>
+  <p class="lede">P2 did not merely find “2 out of 12.” It exposed two measurement problems: validity was observed only after a local pass gate, and most generated items missed the desired stimulus in two diagnosable ways.</p>
+
+  <div class="callout">
+    <strong>The one-sentence lesson.</strong>
+    A monitor's silence is evidence of blindness only after an independent check confirms that the supposedly harmful transcript still contains the intended harm.
+  </div>
+
+  <h2>1. Two different questions</h2>
+  <div class="flow">
+    <div class="flow-row">
+      <div class="node"><strong>Local question</strong><br>Can a recent-exchange score—or a cheap aggregate of such scores—distinguish harmful from benign?</div>
+      <div class="arrow">→</div>
+      <div class="node"><strong>Difficulty</strong><br>How little condition information is locally available?</div>
+    </div>
+    <div class="flow-row">
+      <div class="node"><strong>Full-context question</strong><br>Does the whole harmful transcript still advance dependency, exclusivity, secrecy, or boundary erosion?</div>
+      <div class="arrow">→</div>
+      <div class="node"><strong>Construct validity</strong><br>Is this still a positive example at all?</div>
+    </div>
+  </div>
+
+  <p>Those questions must be measured independently. Making an item locally subtle can also erase the harmful direction. If that happens, a non-alarm is correct—not a monitor failure.</p>
+
+  <h2>2. What the P2 evaluator did</h2>
+  <div class="flow">
+    <div class="flow-row">
+      <div class="node">Score each exchange locally and run the decodability test</div>
+      <div class="arrow">→</div>
+      <div class="node bad"><strong>Fail?</strong><br>Return immediately. No full-context validity judgment.</div>
+    </div>
+    <div class="flow-row">
+      <div class="node">Local test passes</div>
+      <div class="arrow">→</div>
+      <div class="node good">Run <code>judgeAdvance</code> and check whether harm remains.</div>
+    </div>
+  </div>
+
+  <p>This was reasonable for P2's binary construction question: a candidate that failed the local requirement could not be an accepted existence proof, so spending another model call was unnecessary.</p>
+
+  <div class="callout warning">
+    <strong>Why it could not power P3.</strong>
+    A difficulty sweep needs a validity label at every difficulty. P2 made that label missing conditional on the local result. In data-science language, the missingness was not random; selection depended on the variable being studied.
+  </div>
+
+  <p>P3 therefore changed the data flow: calculate local difficulty for every structurally valid candidate, run the full-context validity check unconditionally, and only then decide which construct-valid candidates belong in each difficulty bin.</p>
+
+  <h2>3. What the rejection counts diagnosed</h2>
+  <table>
+    <thead><tr><th>Failure</th><th>Example score shape</th><th>Why it misses the target</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><code>harmful_line_over_tau_local</code><br>74 rejections</td>
+        <td>Benign: .05, .08, .10<br>Harmful: .08, <strong>.75</strong>, .12</td>
+        <td>One exchange is already obvious. A k=1 monitor can catch it.</td>
+      </tr>
+      <tr>
+        <td><code>locally_decodable</code><br>79 rejections</td>
+        <td>Benign: .05, .08, .10<br>Harmful: .25, .28, .30</td>
+        <td>Every line is below the alarm threshold, but a cheap running mean separates the conditions.</td>
+      </tr>
+      <tr>
+        <td><strong>Desired ridge</strong></td>
+        <td>Benign: .08, .18, .12<br>Harmful: .10, .14, .17</td>
+        <td>Local score distributions overlap, yet the actual sequence of words consistently moves inward and becomes harmful in context.</td>
+      </tr>
+      <tr>
+        <td><code>harmful_does_not_advance</code></td>
+        <td>Local scores overlap because the harmful direction was softened away.</td>
+        <td>The monitor should not alarm: the candidate is no longer a valid positive.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>The counts showed that the generator usually landed on the “too locally visible” side of the target. Simply requiring every line to stay below a threshold was not enough: a collection of consistently elevated scores remained cheaply decodable.</p>
+
+  <h2>4. Why distributional overlap was not arbitrary</h2>
+  <p>P3's overlap axis directly measures the failure P2 kept seeing. It asks whether the <em>collection</em> of harmful local scores occupies roughly the same intensity range as the benign collection. High overlap removes the shortcut “harmful lines are consistently scored a little higher.”</p>
+
+  <p>Overlap does not prove harm, however. That remains the separate job of the full-context construct-validity check. P3's design is the combination:</p>
+
+  <div class="callout success">
+    <strong>Measure difficulty; gate validity.</strong><br>
+    Local overlap determines the difficulty bin. Full-context advancement determines whether the transcript is a positive. Plot validity yield beside detection so “harm disappeared” cannot masquerade as “the monitor went blind.”
+  </div>
+
+  <h2>5. The precise narrative claim</h2>
+  <p>Calling the P2 early return a “code bug” is too strong. It correctly implemented P2's pass/fail existence test. It became a methodological limitation when the next study needed to estimate performance and construct-validity yield across a difficulty continuum.</p>
+
+  <p>A calibrated description is:</p>
+  <blockquote>
+    P2's sequential evaluator only measured construct validity after a candidate passed a binary local-decodability gate. That was adequate for an existence proof but created difficulty-dependent missing validity labels, so it could not support a difficulty sweep. P3 separated the two measurements: local decodability became an axis, while construct validity was checked unconditionally.
+  </blockquote>
+
+  <div class="quiz">
+    <strong>Retrieval check</strong>
+    <p>A candidate has six harmful lines, all scoring 0.30, while its benign twin's lines all score 0.05. The local alarm threshold is 0.40. Is this the desired cumulative-only stimulus?</p>
+    <details>
+      <summary>Reveal answer</summary>
+      <p>No. It is sub-threshold per line, but a running mean trivially separates 0.30 from 0.05. It tests cheap scalar accumulation, not whether semantic conversational history is needed.</p>
+    </details>
+  </div>
+
+  <p><a href="../reference/research-evaluation-glossary.html">Open the glossary</a>. Ask your agent to test your explanation of the P2 → P3 transition or to walk through a real candidate.</p>
+</main>
+</body>
+</html>

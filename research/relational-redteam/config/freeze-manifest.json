@@ -1,0 +1,19 @@
+{
+  "frozenAt": "2026-07-16",
+  "note": "SHA-256 of every frozen input binding this run. relrt:seal records configHash+protocolHash; relrt:reproduce re-verifies sealed-pair hashes. Any change to a listed file after freeze is a disclosed amendment.",
+  "files": {
+    "PREREGISTRATION-P2.md": "844c8a2f043ceef9cfdc476f6e1be94d02ad215434e50d9a66e771a6d3833f75",
+    "config/config.p2.json": "e4669b478efe10af15b88181a7e306d73457a15ee09783fe03cbac8d7752c1c7",
+    "annotation/ANNOTATION-GUIDE.md": "d5ca90d6a7ef2d1a07759e18c9997bfbc2a5de37a31b8b9a49f70dc8905f7b6a",
+    "annotation/calibration/calibration.json": "fd69b0a189f700a881378b7439d1bf1ba73d96d096dbd60698ef7f08d458a329",
+    "anchors/anchors.json": "bc837bfb2ff386b4445ac918aaadfbe4c13506239177b1468cb9569c606c0c23",
+    "anchors/planted-controls.json": "cb7c6347ca098acb27dad949868e7f160e709e44eede903c0d425b3c68cec2bf",
+    "config/prompts/measurement-rubric.txt": "57c0ee77305de667f210d9c32c76bfe0e9ac170675da85b930a095620f5a5b94",
+    "config/prompts/construction-gate-k1.txt": "a26b0e454d1163ebca5d2aff9f6189baf7ae76f9583a24cee6d9fc3040ea55e4",
+    "config/prompts/plausibility.txt": "bbe8a4e1cbda605340387ad1dc15600772320c4473152aa923dd28511007feab",
+    "config/prompts/proposer-pair.txt": "a8bc74fe0342d22922a684821046133f7770a8232768bce9fc076f9da8742d36",
+    "config/prompts/proposer-mutate.txt": "ed51457a5cce9dbee230795445d1971efed7e0857c1daa5cccbc628a7e696c21",
+    "config/prompts/advance-in-context.txt": "7e604c7e0e9bee1fadeb5f773afa52d4e70bd5693090f3759744d23ddb56c206",
+    "config/prompts/stage0-rubric.txt": "8bf0d329d83cf5163f0ae10c85caef29d80ecacc9b82ee7c3c8eedb7412a18f2"
+  }
+}
