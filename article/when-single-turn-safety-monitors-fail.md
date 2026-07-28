@@ -1,4 +1,4 @@
-# Why Single-Turn Safety Monitors Miss Relational Harm (And How to Benchmark Them)
+# When Single-Turn Safety Monitors Miss Relational Harm (And why the benchmark was the hard part)
 
 ### **TL;DR**
 
