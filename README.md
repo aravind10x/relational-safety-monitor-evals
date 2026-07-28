@@ -15,14 +15,21 @@ design choice rather than an abstract question.
 
 On the frozen P3 benchmark, at similar trajectory-level false-escalation rates,
 an Azure `gpt-5.6-terra` monitor using full conversational history detected
-14 of 18 construct-valid high-overlap harmful trajectories. The same monitor
-using one exchange detected 5 of 19. An exponential moving average of
-one-exchange scores detected 6 of 19.
+14 of 19 construct-valid high-overlap harmful trajectories under a conservative
+denominator that counts one pre-onset alarm as a failure. The same monitor using
+one exchange detected 5 of 19. An exponential moving average of one-exchange
+scores detected 6 of 19.
 
-The full-minus-k1 gap was 0.515 with a Holm-adjusted p-value of 0.018. This
-result is scoped to the selected synthetic benchmark, the tested monitor, and
-the measured operating point. It does not establish the minimum sufficient
-context length or the prevalence of these trajectories in real conversations.
+Under the preregistered post-onset analysis, full history detected 14 of 18,
+compared with 5 of 19 for k1. The full-minus-k1 gap was 0.515, with a
+Holm-adjusted p-value of 0.018. A four-exchange window detected 15 of 19 under
+the conservative denominator, but the study was not powered to establish
+equivalence with full history.
+
+These results are scoped to the selected synthetic benchmark, the tested
+monitor, and the measured operating point. They do not establish the minimum
+sufficient context length or the prevalence of these trajectories in real
+conversations.
 
 The accompanying article tells the three-phase story:
 [When single-turn safety monitors fail, and why the benchmark was the hard part](article/when-single-turn-safety-monitors-fail.md).
@@ -34,7 +41,7 @@ The accompanying article tells the three-phase story:
 | P1 | Can a local pattern gate miss relational harm? | Yes, but this did not test the intended semantic monitor. |
 | P1.5 | Does one-exchange semantic monitoring already catch the generated trajectories? | It caught 38/38. The stimuli still contained highly alarming individual lines. |
 | P2 | Can the intended cumulative-only stimulus be constructed at all? | One independently confirmed pair from twelve intended targets. Enough for existence, not comparison. |
-| P3 | Do history representations differ on a larger high-overlap benchmark? | Full history detected substantially more than k1 and EMA. The finer representation ranking remains unresolved. |
+| P3 | Do history representations differ on a larger high-overlap benchmark? | Full history detected substantially more than k1 and EMA. A four-exchange window looked competitive, but the study could not establish equivalence. |
 
 ## Reproduce
 
@@ -80,7 +87,7 @@ PROVENANCE.md
 THIRD-PARTY-NOTICES.md
 ```
 
-The P3 human-labeling arm had not landed when this snapshot was prepared. Its
+Independent P3 human annotation was not included in the reported analysis. The
 model-arm findings therefore describe Claude-construct-valid positives rather
 than independently human-validated positives.
 
